@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Secrets (never commit)
+.env
+*.key
+*.pem
+secrets.*
+
+# Data: raw/real data is NEVER committed (see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Runtime logs (generated)
+logs/*.jsonl
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

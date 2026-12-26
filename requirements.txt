@@ -1,0 +1,6 @@
+# Add packages as the team needs them, and pin versions before M4.
+numpy
+pandas
+scikit-learn
+matplotlib
+pytest
