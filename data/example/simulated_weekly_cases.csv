@@ -1,0 +1,1873 @@
+week_start,district,disease,cases,rainfall_mm,temp_mean_c,is_simulated
+2023-01-02,Accra Metropolitan,cholera,0,3.8,27.3,true
+2023-01-02,Accra Metropolitan,malaria,90,3.8,27.3,true
+2023-01-02,Adentan,cholera,,3.8,27.3,true
+2023-01-02,Adentan,malaria,28,3.8,27.3,true
+2023-01-02,Ashaiman,cholera,0,3.8,27.3,true
+2023-01-02,Ashaiman,malaria,44,3.8,27.3,true
+2023-01-02,Ga East,cholera,0,3.8,27.3,true
+2023-01-02,Ga East,malaria,42,3.8,27.3,true
+2023-01-02,Ga West,cholera,0,3.8,27.3,true
+2023-01-02,Ga West,malaria,42,3.8,27.3,true
+2023-01-02,Tema Metropolitan,cholera,0,3.8,27.3,true
+2023-01-02,Tema Metropolitan,malaria,39,3.8,27.3,true
+2023-01-09,Accra Metropolitan,cholera,0,3.6,28.4,true
+2023-01-09,Accra Metropolitan,malaria,95,3.6,28.4,true
+2023-01-09,Adentan,cholera,0,3.6,28.4,true
+2023-01-09,Adentan,malaria,31,3.6,28.4,true
+2023-01-09,Ashaiman,cholera,0,3.6,28.4,true
+2023-01-09,Ashaiman,malaria,62,3.6,28.4,true
+2023-01-09,Ga East,cholera,0,3.6,28.4,true
+2023-01-09,Ga East,malaria,52,3.6,28.4,true
+2023-01-09,Ga West,cholera,0,3.6,28.4,true
+2023-01-09,Ga West,malaria,54,3.6,28.4,true
+2023-01-09,Tema Metropolitan,cholera,0,3.6,28.4,true
+2023-01-09,Tema Metropolitan,malaria,55,3.6,28.4,true
+2023-01-16,Accra Metropolitan,cholera,0,4.1,28.0,true
+2023-01-16,Accra Metropolitan,malaria,111,4.1,28.0,true
+2023-01-16,Adentan,cholera,0,4.1,28.0,true
+2023-01-16,Adentan,malaria,38,4.1,28.0,true
+2023-01-16,Ashaiman,cholera,0,4.1,28.0,true
+2023-01-16,Ashaiman,malaria,40,4.1,28.0,true
+2023-01-16,Ga East,cholera,0,4.1,28.0,true
+2023-01-16,Ga East,malaria,40,4.1,28.0,true
+2023-01-16,Ga West,cholera,0,4.1,28.0,true
+2023-01-16,Ga West,malaria,43,4.1,28.0,true
+2023-01-16,Tema Metropolitan,cholera,0,4.1,28.0,true
+2023-01-16,Tema Metropolitan,malaria,64,4.1,28.0,true
+2023-01-23,Accra Metropolitan,cholera,0,10.6,28.5,true
+2023-01-23,Accra Metropolitan,malaria,65,10.6,28.5,true
+2023-01-23,Adentan,cholera,0,10.6,28.5,true
+2023-01-23,Adentan,malaria,24,10.6,28.5,true
+2023-01-23,Ashaiman,cholera,0,10.6,28.5,true
+2023-01-23,Ashaiman,malaria,50,10.6,28.5,true
+2023-01-23,Ga East,cholera,0,10.6,28.5,true
+2023-01-23,Ga East,malaria,35,10.6,28.5,true
+2023-01-23,Ga West,cholera,0,10.6,28.5,true
+2023-01-23,Ga West,malaria,46,10.6,28.5,true
+2023-01-23,Tema Metropolitan,cholera,0,10.6,28.5,true
+2023-01-23,Tema Metropolitan,malaria,47,10.6,28.5,true
+2023-01-30,Accra Metropolitan,cholera,0,4.0,28.9,true
+2023-01-30,Accra Metropolitan,malaria,97,4.0,28.9,true
+2023-01-30,Adentan,cholera,0,4.0,28.9,true
+2023-01-30,Adentan,malaria,23,4.0,28.9,true
+2023-01-30,Ashaiman,cholera,0,4.0,28.9,true
+2023-01-30,Ashaiman,malaria,44,4.0,28.9,true
+2023-01-30,Ga East,cholera,0,4.0,28.9,true
+2023-01-30,Ga East,malaria,46,4.0,28.9,true
+2023-01-30,Ga West,cholera,0,4.0,28.9,true
+2023-01-30,Ga West,malaria,42,4.0,28.9,true
+2023-01-30,Tema Metropolitan,cholera,0,4.0,28.9,true
+2023-01-30,Tema Metropolitan,malaria,56,4.0,28.9,true
+2023-02-06,Accra Metropolitan,cholera,0,0,28.6,true
+2023-02-06,Accra Metropolitan,malaria,67,0,28.6,true
+2023-02-06,Adentan,cholera,0,0,28.6,true
+2023-02-06,Adentan,malaria,32,0,28.6,true
+2023-02-06,Ashaiman,cholera,0,0,28.6,true
+2023-02-06,Ashaiman,malaria,64,0,28.6,true
+2023-02-06,Ga East,cholera,0,0,28.6,true
+2023-02-06,Ga East,malaria,39,0,28.6,true
+2023-02-06,Ga West,cholera,0,0,28.6,true
+2023-02-06,Ga West,malaria,44,0,28.6,true
+2023-02-06,Tema Metropolitan,cholera,0,0,28.6,true
+2023-02-06,Tema Metropolitan,malaria,,0,28.6,true
+2023-02-13,Accra Metropolitan,cholera,0,7.7,28.5,true
+2023-02-13,Accra Metropolitan,malaria,94,7.7,28.5,true
+2023-02-13,Adentan,cholera,0,7.7,28.5,true
+2023-02-13,Adentan,malaria,28,7.7,28.5,true
+2023-02-13,Ashaiman,cholera,0,7.7,28.5,true
+2023-02-13,Ashaiman,malaria,56,7.7,28.5,true
+2023-02-13,Ga East,cholera,0,7.7,28.5,true
+2023-02-13,Ga East,malaria,47,7.7,28.5,true
+2023-02-13,Ga West,cholera,0,7.7,28.5,true
+2023-02-13,Ga West,malaria,47,7.7,28.5,true
+2023-02-13,Tema Metropolitan,cholera,0,7.7,28.5,true
+2023-02-13,Tema Metropolitan,malaria,49,7.7,28.5,true
+2023-02-20,Accra Metropolitan,cholera,0,2.9,29.5,true
+2023-02-20,Accra Metropolitan,malaria,122,2.9,29.5,true
+2023-02-20,Adentan,cholera,0,2.9,29.5,true
+2023-02-20,Adentan,malaria,22,2.9,29.5,true
+2023-02-20,Ashaiman,cholera,0,2.9,29.5,true
+2023-02-20,Ashaiman,malaria,60,2.9,29.5,true
+2023-02-20,Ga East,cholera,0,2.9,29.5,true
+2023-02-20,Ga East,malaria,44,2.9,29.5,true
+2023-02-20,Ga West,cholera,0,2.9,29.5,true
+2023-02-20,Ga West,malaria,56,2.9,29.5,true
+2023-02-20,Tema Metropolitan,cholera,0,2.9,29.5,true
+2023-02-20,Tema Metropolitan,malaria,70,2.9,29.5,true
+2023-02-27,Accra Metropolitan,cholera,0,3.3,28.6,true
+2023-02-27,Accra Metropolitan,malaria,79,3.3,28.6,true
+2023-02-27,Adentan,cholera,0,3.3,28.6,true
+2023-02-27,Adentan,malaria,25,3.3,28.6,true
+2023-02-27,Ashaiman,cholera,0,3.3,28.6,true
+2023-02-27,Ashaiman,malaria,63,3.3,28.6,true
+2023-02-27,Ga East,cholera,0,3.3,28.6,true
+2023-02-27,Ga East,malaria,44,3.3,28.6,true
+2023-02-27,Ga West,cholera,0,3.3,28.6,true
+2023-02-27,Ga West,malaria,49,3.3,28.6,true
+2023-02-27,Tema Metropolitan,cholera,0,3.3,28.6,true
+2023-02-27,Tema Metropolitan,malaria,76,3.3,28.6,true
+2023-03-06,Accra Metropolitan,cholera,0,5.9,28.4,true
+2023-03-06,Accra Metropolitan,malaria,105,5.9,28.4,true
+2023-03-06,Adentan,cholera,0,5.9,28.4,true
+2023-03-06,Adentan,malaria,24,5.9,28.4,true
+2023-03-06,Ashaiman,cholera,0,5.9,28.4,true
+2023-03-06,Ashaiman,malaria,41,5.9,28.4,true
+2023-03-06,Ga East,cholera,,5.9,28.4,true
+2023-03-06,Ga East,malaria,40,5.9,28.4,true
+2023-03-06,Ga West,cholera,0,5.9,28.4,true
+2023-03-06,Ga West,malaria,42,5.9,28.4,true
+2023-03-06,Tema Metropolitan,cholera,0,5.9,28.4,true
+2023-03-06,Tema Metropolitan,malaria,59,5.9,28.4,true
+2023-03-13,Accra Metropolitan,cholera,0,6.9,28.5,true
+2023-03-13,Accra Metropolitan,malaria,101,6.9,28.5,true
+2023-03-13,Adentan,cholera,0,6.9,28.5,true
+2023-03-13,Adentan,malaria,24,6.9,28.5,true
+2023-03-13,Ashaiman,cholera,0,6.9,28.5,true
+2023-03-13,Ashaiman,malaria,51,6.9,28.5,true
+2023-03-13,Ga East,cholera,0,6.9,28.5,true
+2023-03-13,Ga East,malaria,42,6.9,28.5,true
+2023-03-13,Ga West,cholera,0,6.9,28.5,true
+2023-03-13,Ga West,malaria,50,6.9,28.5,true
+2023-03-13,Tema Metropolitan,cholera,0,6.9,28.5,true
+2023-03-13,Tema Metropolitan,malaria,61,6.9,28.5,true
+2023-03-20,Accra Metropolitan,cholera,0,14.3,29.2,true
+2023-03-20,Accra Metropolitan,malaria,86,14.3,29.2,true
+2023-03-20,Adentan,cholera,0,14.3,29.2,true
+2023-03-20,Adentan,malaria,30,14.3,29.2,true
+2023-03-20,Ashaiman,cholera,0,14.3,29.2,true
+2023-03-20,Ashaiman,malaria,51,14.3,29.2,true
+2023-03-20,Ga East,cholera,0,14.3,29.2,true
+2023-03-20,Ga East,malaria,45,14.3,29.2,true
+2023-03-20,Ga West,cholera,0,14.3,29.2,true
+2023-03-20,Ga West,malaria,43,14.3,29.2,true
+2023-03-20,Tema Metropolitan,cholera,0,14.3,29.2,true
+2023-03-20,Tema Metropolitan,malaria,67,14.3,29.2,true
+2023-03-27,Accra Metropolitan,cholera,0,10.4,28.5,true
+2023-03-27,Accra Metropolitan,malaria,88,10.4,28.5,true
+2023-03-27,Adentan,cholera,0,10.4,28.5,true
+2023-03-27,Adentan,malaria,29,10.4,28.5,true
+2023-03-27,Ashaiman,cholera,0,10.4,28.5,true
+2023-03-27,Ashaiman,malaria,40,10.4,28.5,true
+2023-03-27,Ga East,cholera,0,10.4,28.5,true
+2023-03-27,Ga East,malaria,46,10.4,28.5,true
+2023-03-27,Ga West,cholera,0,10.4,28.5,true
+2023-03-27,Ga West,malaria,37,10.4,28.5,true
+2023-03-27,Tema Metropolitan,cholera,0,10.4,28.5,true
+2023-03-27,Tema Metropolitan,malaria,65,10.4,28.5,true
+2023-04-03,Accra Metropolitan,cholera,0,6.3,28.6,true
+2023-04-03,Accra Metropolitan,malaria,83,6.3,28.6,true
+2023-04-03,Adentan,cholera,0,6.3,28.6,true
+2023-04-03,Adentan,malaria,25,6.3,28.6,true
+2023-04-03,Ashaiman,cholera,0,6.3,28.6,true
+2023-04-03,Ashaiman,malaria,49,6.3,28.6,true
+2023-04-03,Ga East,cholera,0,6.3,28.6,true
+2023-04-03,Ga East,malaria,43,6.3,28.6,true
+2023-04-03,Ga West,cholera,0,6.3,28.6,true
+2023-04-03,Ga West,malaria,57,6.3,28.6,true
+2023-04-03,Tema Metropolitan,cholera,0,6.3,28.6,true
+2023-04-03,Tema Metropolitan,malaria,69,6.3,28.6,true
+2023-04-10,Accra Metropolitan,cholera,0,0.2,28.8,true
+2023-04-10,Accra Metropolitan,malaria,122,0.2,28.8,true
+2023-04-10,Adentan,cholera,0,0.2,28.8,true
+2023-04-10,Adentan,malaria,26,0.2,28.8,true
+2023-04-10,Ashaiman,cholera,0,0.2,28.8,true
+2023-04-10,Ashaiman,malaria,46,0.2,28.8,true
+2023-04-10,Ga East,cholera,0,0.2,28.8,true
+2023-04-10,Ga East,malaria,53,0.2,28.8,true
+2023-04-10,Ga West,cholera,0,0.2,28.8,true
+2023-04-10,Ga West,malaria,35,0.2,28.8,true
+2023-04-10,Tema Metropolitan,cholera,0,0.2,28.8,true
+2023-04-10,Tema Metropolitan,malaria,60,0.2,28.8,true
+2023-04-17,Accra Metropolitan,cholera,0,0,27.9,true
+2023-04-17,Accra Metropolitan,malaria,106,0,27.9,true
+2023-04-17,Adentan,cholera,0,0,27.9,true
+2023-04-17,Adentan,malaria,38,0,27.9,true
+2023-04-17,Ashaiman,cholera,0,0,27.9,true
+2023-04-17,Ashaiman,malaria,67,0,27.9,true
+2023-04-17,Ga East,cholera,0,0,27.9,true
+2023-04-17,Ga East,malaria,54,0,27.9,true
+2023-04-17,Ga West,cholera,0,0,27.9,true
+2023-04-17,Ga West,malaria,53,0,27.9,true
+2023-04-17,Tema Metropolitan,cholera,0,0,27.9,true
+2023-04-17,Tema Metropolitan,malaria,72,0,27.9,true
+2023-04-24,Accra Metropolitan,cholera,0,13.3,27.1,true
+2023-04-24,Accra Metropolitan,malaria,94,13.3,27.1,true
+2023-04-24,Adentan,cholera,0,13.3,27.1,true
+2023-04-24,Adentan,malaria,33,13.3,27.1,true
+2023-04-24,Ashaiman,cholera,0,13.3,27.1,true
+2023-04-24,Ashaiman,malaria,56,13.3,27.1,true
+2023-04-24,Ga East,cholera,0,13.3,27.1,true
+2023-04-24,Ga East,malaria,44,13.3,27.1,true
+2023-04-24,Ga West,cholera,0,13.3,27.1,true
+2023-04-24,Ga West,malaria,,13.3,27.1,true
+2023-04-24,Tema Metropolitan,cholera,0,13.3,27.1,true
+2023-04-24,Tema Metropolitan,malaria,81,13.3,27.1,true
+2023-05-01,Accra Metropolitan,cholera,0,28.1,28.0,true
+2023-05-01,Accra Metropolitan,malaria,84,28.1,28.0,true
+2023-05-01,Adentan,cholera,0,28.1,28.0,true
+2023-05-01,Adentan,malaria,31,28.1,28.0,true
+2023-05-01,Ashaiman,cholera,0,28.1,28.0,true
+2023-05-01,Ashaiman,malaria,49,28.1,28.0,true
+2023-05-01,Ga East,cholera,0,28.1,28.0,true
+2023-05-01,Ga East,malaria,49,28.1,28.0,true
+2023-05-01,Ga West,cholera,0,28.1,28.0,true
+2023-05-01,Ga West,malaria,66,28.1,28.0,true
+2023-05-01,Tema Metropolitan,cholera,0,28.1,28.0,true
+2023-05-01,Tema Metropolitan,malaria,57,28.1,28.0,true
+2023-05-08,Accra Metropolitan,cholera,0,27.4,27.8,true
+2023-05-08,Accra Metropolitan,malaria,76,27.4,27.8,true
+2023-05-08,Adentan,cholera,0,27.4,27.8,true
+2023-05-08,Adentan,malaria,27,27.4,27.8,true
+2023-05-08,Ashaiman,cholera,0,27.4,27.8,true
+2023-05-08,Ashaiman,malaria,45,27.4,27.8,true
+2023-05-08,Ga East,cholera,0,27.4,27.8,true
+2023-05-08,Ga East,malaria,39,27.4,27.8,true
+2023-05-08,Ga West,cholera,0,27.4,27.8,true
+2023-05-08,Ga West,malaria,38,27.4,27.8,true
+2023-05-08,Tema Metropolitan,cholera,0,27.4,27.8,true
+2023-05-08,Tema Metropolitan,malaria,58,27.4,27.8,true
+2023-05-15,Accra Metropolitan,cholera,0,38.3,27.2,true
+2023-05-15,Accra Metropolitan,malaria,90,38.3,27.2,true
+2023-05-15,Adentan,cholera,0,38.3,27.2,true
+2023-05-15,Adentan,malaria,31,38.3,27.2,true
+2023-05-15,Ashaiman,cholera,0,38.3,27.2,true
+2023-05-15,Ashaiman,malaria,59,38.3,27.2,true
+2023-05-15,Ga East,cholera,0,38.3,27.2,true
+2023-05-15,Ga East,malaria,46,38.3,27.2,true
+2023-05-15,Ga West,cholera,0,38.3,27.2,true
+2023-05-15,Ga West,malaria,48,38.3,27.2,true
+2023-05-15,Tema Metropolitan,cholera,0,38.3,27.2,true
+2023-05-15,Tema Metropolitan,malaria,60,38.3,27.2,true
+2023-05-22,Accra Metropolitan,cholera,8,56.0,27.8,true
+2023-05-22,Accra Metropolitan,malaria,99,56.0,27.8,true
+2023-05-22,Adentan,cholera,0,56.0,27.8,true
+2023-05-22,Adentan,malaria,30,56.0,27.8,true
+2023-05-22,Ashaiman,cholera,0,56.0,27.8,true
+2023-05-22,Ashaiman,malaria,57,56.0,27.8,true
+2023-05-22,Ga East,cholera,0,56.0,27.8,true
+2023-05-22,Ga East,malaria,40,56.0,27.8,true
+2023-05-22,Ga West,cholera,0,56.0,27.8,true
+2023-05-22,Ga West,malaria,50,56.0,27.8,true
+2023-05-22,Tema Metropolitan,cholera,0,56.0,27.8,true
+2023-05-22,Tema Metropolitan,malaria,71,56.0,27.8,true
+2023-05-29,Accra Metropolitan,cholera,22,49.7,27.5,true
+2023-05-29,Accra Metropolitan,malaria,141,49.7,27.5,true
+2023-05-29,Adentan,cholera,,49.7,27.5,true
+2023-05-29,Adentan,malaria,44,49.7,27.5,true
+2023-05-29,Ashaiman,cholera,0,49.7,27.5,true
+2023-05-29,Ashaiman,malaria,81,49.7,27.5,true
+2023-05-29,Ga East,cholera,0,49.7,27.5,true
+2023-05-29,Ga East,malaria,51,49.7,27.5,true
+2023-05-29,Ga West,cholera,0,49.7,27.5,true
+2023-05-29,Ga West,malaria,74,49.7,27.5,true
+2023-05-29,Tema Metropolitan,cholera,0,49.7,27.5,true
+2023-05-29,Tema Metropolitan,malaria,78,49.7,27.5,true
+2023-06-05,Accra Metropolitan,cholera,27,62.5,26.5,true
+2023-06-05,Accra Metropolitan,malaria,119,62.5,26.5,true
+2023-06-05,Adentan,cholera,0,62.5,26.5,true
+2023-06-05,Adentan,malaria,41,62.5,26.5,true
+2023-06-05,Ashaiman,cholera,0,62.5,26.5,true
+2023-06-05,Ashaiman,malaria,73,62.5,26.5,true
+2023-06-05,Ga East,cholera,0,62.5,26.5,true
+2023-06-05,Ga East,malaria,52,62.5,26.5,true
+2023-06-05,Ga West,cholera,0,62.5,26.5,true
+2023-06-05,Ga West,malaria,63,62.5,26.5,true
+2023-06-05,Tema Metropolitan,cholera,,62.5,26.5,true
+2023-06-05,Tema Metropolitan,malaria,88,62.5,26.5,true
+2023-06-12,Accra Metropolitan,cholera,7,65.3,27.1,true
+2023-06-12,Accra Metropolitan,malaria,129,65.3,27.1,true
+2023-06-12,Adentan,cholera,0,65.3,27.1,true
+2023-06-12,Adentan,malaria,48,65.3,27.1,true
+2023-06-12,Ashaiman,cholera,0,65.3,27.1,true
+2023-06-12,Ashaiman,malaria,97,65.3,27.1,true
+2023-06-12,Ga East,cholera,0,65.3,27.1,true
+2023-06-12,Ga East,malaria,77,65.3,27.1,true
+2023-06-12,Ga West,cholera,0,65.3,27.1,true
+2023-06-12,Ga West,malaria,78,65.3,27.1,true
+2023-06-12,Tema Metropolitan,cholera,0,65.3,27.1,true
+2023-06-12,Tema Metropolitan,malaria,89,65.3,27.1,true
+2023-06-19,Accra Metropolitan,cholera,4,58.7,26.5,true
+2023-06-19,Accra Metropolitan,malaria,159,58.7,26.5,true
+2023-06-19,Adentan,cholera,0,58.7,26.5,true
+2023-06-19,Adentan,malaria,51,58.7,26.5,true
+2023-06-19,Ashaiman,cholera,0,58.7,26.5,true
+2023-06-19,Ashaiman,malaria,90,58.7,26.5,true
+2023-06-19,Ga East,cholera,0,58.7,26.5,true
+2023-06-19,Ga East,malaria,70,58.7,26.5,true
+2023-06-19,Ga West,cholera,0,58.7,26.5,true
+2023-06-19,Ga West,malaria,73,58.7,26.5,true
+2023-06-19,Tema Metropolitan,cholera,,58.7,26.5,true
+2023-06-19,Tema Metropolitan,malaria,112,58.7,26.5,true
+2023-06-26,Accra Metropolitan,cholera,0,37.3,25.7,true
+2023-06-26,Accra Metropolitan,malaria,144,37.3,25.7,true
+2023-06-26,Adentan,cholera,0,37.3,25.7,true
+2023-06-26,Adentan,malaria,51,37.3,25.7,true
+2023-06-26,Ashaiman,cholera,0,37.3,25.7,true
+2023-06-26,Ashaiman,malaria,92,37.3,25.7,true
+2023-06-26,Ga East,cholera,0,37.3,25.7,true
+2023-06-26,Ga East,malaria,73,37.3,25.7,true
+2023-06-26,Ga West,cholera,0,37.3,25.7,true
+2023-06-26,Ga West,malaria,88,37.3,25.7,true
+2023-06-26,Tema Metropolitan,cholera,0,37.3,25.7,true
+2023-06-26,Tema Metropolitan,malaria,111,37.3,25.7,true
+2023-07-03,Accra Metropolitan,cholera,0,30.1,26.5,true
+2023-07-03,Accra Metropolitan,malaria,187,30.1,26.5,true
+2023-07-03,Adentan,cholera,0,30.1,26.5,true
+2023-07-03,Adentan,malaria,60,30.1,26.5,true
+2023-07-03,Ashaiman,cholera,0,30.1,26.5,true
+2023-07-03,Ashaiman,malaria,102,30.1,26.5,true
+2023-07-03,Ga East,cholera,0,30.1,26.5,true
+2023-07-03,Ga East,malaria,76,30.1,26.5,true
+2023-07-03,Ga West,cholera,0,30.1,26.5,true
+2023-07-03,Ga West,malaria,81,30.1,26.5,true
+2023-07-03,Tema Metropolitan,cholera,0,30.1,26.5,true
+2023-07-03,Tema Metropolitan,malaria,120,30.1,26.5,true
+2023-07-10,Accra Metropolitan,cholera,0,19.6,26.1,true
+2023-07-10,Accra Metropolitan,malaria,183,19.6,26.1,true
+2023-07-10,Adentan,cholera,,19.6,26.1,true
+2023-07-10,Adentan,malaria,55,19.6,26.1,true
+2023-07-10,Ashaiman,cholera,0,19.6,26.1,true
+2023-07-10,Ashaiman,malaria,108,19.6,26.1,true
+2023-07-10,Ga East,cholera,0,19.6,26.1,true
+2023-07-10,Ga East,malaria,80,19.6,26.1,true
+2023-07-10,Ga West,cholera,0,19.6,26.1,true
+2023-07-10,Ga West,malaria,86,19.6,26.1,true
+2023-07-10,Tema Metropolitan,cholera,0,19.6,26.1,true
+2023-07-10,Tema Metropolitan,malaria,124,19.6,26.1,true
+2023-07-17,Accra Metropolitan,cholera,,17.6,25.6,true
+2023-07-17,Accra Metropolitan,malaria,167,17.6,25.6,true
+2023-07-17,Adentan,cholera,0,17.6,25.6,true
+2023-07-17,Adentan,malaria,54,17.6,25.6,true
+2023-07-17,Ashaiman,cholera,0,17.6,25.6,true
+2023-07-17,Ashaiman,malaria,87,17.6,25.6,true
+2023-07-17,Ga East,cholera,0,17.6,25.6,true
+2023-07-17,Ga East,malaria,77,17.6,25.6,true
+2023-07-17,Ga West,cholera,0,17.6,25.6,true
+2023-07-17,Ga West,malaria,93,17.6,25.6,true
+2023-07-17,Tema Metropolitan,cholera,0,17.6,25.6,true
+2023-07-17,Tema Metropolitan,malaria,122,17.6,25.6,true
+2023-07-24,Accra Metropolitan,cholera,0,0,26.1,true
+2023-07-24,Accra Metropolitan,malaria,127,0,26.1,true
+2023-07-24,Adentan,cholera,0,0,26.1,true
+2023-07-24,Adentan,malaria,51,0,26.1,true
+2023-07-24,Ashaiman,cholera,0,0,26.1,true
+2023-07-24,Ashaiman,malaria,88,0,26.1,true
+2023-07-24,Ga East,cholera,0,0,26.1,true
+2023-07-24,Ga East,malaria,72,0,26.1,true
+2023-07-24,Ga West,cholera,0,0,26.1,true
+2023-07-24,Ga West,malaria,,0,26.1,true
+2023-07-24,Tema Metropolitan,cholera,0,0,26.1,true
+2023-07-24,Tema Metropolitan,malaria,99,0,26.1,true
+2023-07-31,Accra Metropolitan,cholera,0,10.6,26.0,true
+2023-07-31,Accra Metropolitan,malaria,122,10.6,26.0,true
+2023-07-31,Adentan,cholera,0,10.6,26.0,true
+2023-07-31,Adentan,malaria,46,10.6,26.0,true
+2023-07-31,Ashaiman,cholera,0,10.6,26.0,true
+2023-07-31,Ashaiman,malaria,73,10.6,26.0,true
+2023-07-31,Ga East,cholera,0,10.6,26.0,true
+2023-07-31,Ga East,malaria,54,10.6,26.0,true
+2023-07-31,Ga West,cholera,0,10.6,26.0,true
+2023-07-31,Ga West,malaria,61,10.6,26.0,true
+2023-07-31,Tema Metropolitan,cholera,0,10.6,26.0,true
+2023-07-31,Tema Metropolitan,malaria,89,10.6,26.0,true
+2023-08-07,Accra Metropolitan,cholera,0,0,25.4,true
+2023-08-07,Accra Metropolitan,malaria,117,0,25.4,true
+2023-08-07,Adentan,cholera,0,0,25.4,true
+2023-08-07,Adentan,malaria,32,0,25.4,true
+2023-08-07,Ashaiman,cholera,0,0,25.4,true
+2023-08-07,Ashaiman,malaria,65,0,25.4,true
+2023-08-07,Ga East,cholera,0,0,25.4,true
+2023-08-07,Ga East,malaria,45,0,25.4,true
+2023-08-07,Ga West,cholera,0,0,25.4,true
+2023-08-07,Ga West,malaria,64,0,25.4,true
+2023-08-07,Tema Metropolitan,cholera,0,0,25.4,true
+2023-08-07,Tema Metropolitan,malaria,75,0,25.4,true
+2023-08-14,Accra Metropolitan,cholera,0,0,25.8,true
+2023-08-14,Accra Metropolitan,malaria,116,0,25.8,true
+2023-08-14,Adentan,cholera,0,0,25.8,true
+2023-08-14,Adentan,malaria,38,0,25.8,true
+2023-08-14,Ashaiman,cholera,0,0,25.8,true
+2023-08-14,Ashaiman,malaria,71,0,25.8,true
+2023-08-14,Ga East,cholera,0,0,25.8,true
+2023-08-14,Ga East,malaria,58,0,25.8,true
+2023-08-14,Ga West,cholera,0,0,25.8,true
+2023-08-14,Ga West,malaria,61,0,25.8,true
+2023-08-14,Tema Metropolitan,cholera,0,0,25.8,true
+2023-08-14,Tema Metropolitan,malaria,83,0,25.8,true
+2023-08-21,Accra Metropolitan,cholera,0,0.3,26.1,true
+2023-08-21,Accra Metropolitan,malaria,67,0.3,26.1,true
+2023-08-21,Adentan,cholera,0,0.3,26.1,true
+2023-08-21,Adentan,malaria,26,0.3,26.1,true
+2023-08-21,Ashaiman,cholera,0,0.3,26.1,true
+2023-08-21,Ashaiman,malaria,48,0.3,26.1,true
+2023-08-21,Ga East,cholera,0,0.3,26.1,true
+2023-08-21,Ga East,malaria,34,0.3,26.1,true
+2023-08-21,Ga West,cholera,0,0.3,26.1,true
+2023-08-21,Ga West,malaria,50,0.3,26.1,true
+2023-08-21,Tema Metropolitan,cholera,0,0.3,26.1,true
+2023-08-21,Tema Metropolitan,malaria,61,0.3,26.1,true
+2023-08-28,Accra Metropolitan,cholera,0,0,25.2,true
+2023-08-28,Accra Metropolitan,malaria,77,0,25.2,true
+2023-08-28,Adentan,cholera,0,0,25.2,true
+2023-08-28,Adentan,malaria,37,0,25.2,true
+2023-08-28,Ashaiman,cholera,0,0,25.2,true
+2023-08-28,Ashaiman,malaria,56,0,25.2,true
+2023-08-28,Ga East,cholera,0,0,25.2,true
+2023-08-28,Ga East,malaria,54,0,25.2,true
+2023-08-28,Ga West,cholera,0,0,25.2,true
+2023-08-28,Ga West,malaria,46,0,25.2,true
+2023-08-28,Tema Metropolitan,cholera,0,0,25.2,true
+2023-08-28,Tema Metropolitan,malaria,58,0,25.2,true
+2023-09-04,Accra Metropolitan,cholera,0,13.9,25.7,true
+2023-09-04,Accra Metropolitan,malaria,83,13.9,25.7,true
+2023-09-04,Adentan,cholera,0,13.9,25.7,true
+2023-09-04,Adentan,malaria,25,13.9,25.7,true
+2023-09-04,Ashaiman,cholera,0,13.9,25.7,true
+2023-09-04,Ashaiman,malaria,49,13.9,25.7,true
+2023-09-04,Ga East,cholera,0,13.9,25.7,true
+2023-09-04,Ga East,malaria,43,13.9,25.7,true
+2023-09-04,Ga West,cholera,0,13.9,25.7,true
+2023-09-04,Ga West,malaria,35,13.9,25.7,true
+2023-09-04,Tema Metropolitan,cholera,0,13.9,25.7,true
+2023-09-04,Tema Metropolitan,malaria,54,13.9,25.7,true
+2023-09-11,Accra Metropolitan,cholera,0,15.4,25.5,true
+2023-09-11,Accra Metropolitan,malaria,71,15.4,25.5,true
+2023-09-11,Adentan,cholera,0,15.4,25.5,true
+2023-09-11,Adentan,malaria,23,15.4,25.5,true
+2023-09-11,Ashaiman,cholera,0,15.4,25.5,true
+2023-09-11,Ashaiman,malaria,44,15.4,25.5,true
+2023-09-11,Ga East,cholera,,15.4,25.5,true
+2023-09-11,Ga East,malaria,31,15.4,25.5,true
+2023-09-11,Ga West,cholera,0,15.4,25.5,true
+2023-09-11,Ga West,malaria,37,15.4,25.5,true
+2023-09-11,Tema Metropolitan,cholera,0,15.4,25.5,true
+2023-09-11,Tema Metropolitan,malaria,55,15.4,25.5,true
+2023-09-18,Accra Metropolitan,cholera,0,6.3,26.7,true
+2023-09-18,Accra Metropolitan,malaria,69,6.3,26.7,true
+2023-09-18,Adentan,cholera,0,6.3,26.7,true
+2023-09-18,Adentan,malaria,30,6.3,26.7,true
+2023-09-18,Ashaiman,cholera,0,6.3,26.7,true
+2023-09-18,Ashaiman,malaria,58,6.3,26.7,true
+2023-09-18,Ga East,cholera,0,6.3,26.7,true
+2023-09-18,Ga East,malaria,44,6.3,26.7,true
+2023-09-18,Ga West,cholera,0,6.3,26.7,true
+2023-09-18,Ga West,malaria,43,6.3,26.7,true
+2023-09-18,Tema Metropolitan,cholera,0,6.3,26.7,true
+2023-09-18,Tema Metropolitan,malaria,51,6.3,26.7,true
+2023-09-25,Accra Metropolitan,cholera,0,31.0,24.7,true
+2023-09-25,Accra Metropolitan,malaria,78,31.0,24.7,true
+2023-09-25,Adentan,cholera,0,31.0,24.7,true
+2023-09-25,Adentan,malaria,33,31.0,24.7,true
+2023-09-25,Ashaiman,cholera,0,31.0,24.7,true
+2023-09-25,Ashaiman,malaria,38,31.0,24.7,true
+2023-09-25,Ga East,cholera,0,31.0,24.7,true
+2023-09-25,Ga East,malaria,32,31.0,24.7,true
+2023-09-25,Ga West,cholera,0,31.0,24.7,true
+2023-09-25,Ga West,malaria,44,31.0,24.7,true
+2023-09-25,Tema Metropolitan,cholera,0,31.0,24.7,true
+2023-09-25,Tema Metropolitan,malaria,45,31.0,24.7,true
+2023-10-02,Accra Metropolitan,cholera,0,23.8,26.0,true
+2023-10-02,Accra Metropolitan,malaria,118,23.8,26.0,true
+2023-10-02,Adentan,cholera,0,23.8,26.0,true
+2023-10-02,Adentan,malaria,38,23.8,26.0,true
+2023-10-02,Ashaiman,cholera,0,23.8,26.0,true
+2023-10-02,Ashaiman,malaria,59,23.8,26.0,true
+2023-10-02,Ga East,cholera,0,23.8,26.0,true
+2023-10-02,Ga East,malaria,45,23.8,26.0,true
+2023-10-02,Ga West,cholera,20,23.8,26.0,true
+2023-10-02,Ga West,malaria,47,23.8,26.0,true
+2023-10-02,Tema Metropolitan,cholera,0,23.8,26.0,true
+2023-10-02,Tema Metropolitan,malaria,75,23.8,26.0,true
+2023-10-09,Accra Metropolitan,cholera,0,34.3,25.6,true
+2023-10-09,Accra Metropolitan,malaria,95,34.3,25.6,true
+2023-10-09,Adentan,cholera,0,34.3,25.6,true
+2023-10-09,Adentan,malaria,36,34.3,25.6,true
+2023-10-09,Ashaiman,cholera,0,34.3,25.6,true
+2023-10-09,Ashaiman,malaria,66,34.3,25.6,true
+2023-10-09,Ga East,cholera,0,34.3,25.6,true
+2023-10-09,Ga East,malaria,52,34.3,25.6,true
+2023-10-09,Ga West,cholera,21,34.3,25.6,true
+2023-10-09,Ga West,malaria,55,34.3,25.6,true
+2023-10-09,Tema Metropolitan,cholera,0,34.3,25.6,true
+2023-10-09,Tema Metropolitan,malaria,82,34.3,25.6,true
+2023-10-16,Accra Metropolitan,cholera,0,29.5,25.8,true
+2023-10-16,Accra Metropolitan,malaria,90,29.5,25.8,true
+2023-10-16,Adentan,cholera,0,29.5,25.8,true
+2023-10-16,Adentan,malaria,35,29.5,25.8,true
+2023-10-16,Ashaiman,cholera,0,29.5,25.8,true
+2023-10-16,Ashaiman,malaria,44,29.5,25.8,true
+2023-10-16,Ga East,cholera,0,29.5,25.8,true
+2023-10-16,Ga East,malaria,43,29.5,25.8,true
+2023-10-16,Ga West,cholera,21,29.5,25.8,true
+2023-10-16,Ga West,malaria,46,29.5,25.8,true
+2023-10-16,Tema Metropolitan,cholera,0,29.5,25.8,true
+2023-10-16,Tema Metropolitan,malaria,70,29.5,25.8,true
+2023-10-23,Accra Metropolitan,cholera,0,25.2,27.0,true
+2023-10-23,Accra Metropolitan,malaria,132,25.2,27.0,true
+2023-10-23,Adentan,cholera,0,25.2,27.0,true
+2023-10-23,Adentan,malaria,36,25.2,27.0,true
+2023-10-23,Ashaiman,cholera,0,25.2,27.0,true
+2023-10-23,Ashaiman,malaria,66,25.2,27.0,true
+2023-10-23,Ga East,cholera,0,25.2,27.0,true
+2023-10-23,Ga East,malaria,56,25.2,27.0,true
+2023-10-23,Ga West,cholera,25,25.2,27.0,true
+2023-10-23,Ga West,malaria,68,25.2,27.0,true
+2023-10-23,Tema Metropolitan,cholera,0,25.2,27.0,true
+2023-10-23,Tema Metropolitan,malaria,80,25.2,27.0,true
+2023-10-30,Accra Metropolitan,cholera,0,22.6,26.1,true
+2023-10-30,Accra Metropolitan,malaria,108,22.6,26.1,true
+2023-10-30,Adentan,cholera,0,22.6,26.1,true
+2023-10-30,Adentan,malaria,39,22.6,26.1,true
+2023-10-30,Ashaiman,cholera,0,22.6,26.1,true
+2023-10-30,Ashaiman,malaria,65,22.6,26.1,true
+2023-10-30,Ga East,cholera,0,22.6,26.1,true
+2023-10-30,Ga East,malaria,56,22.6,26.1,true
+2023-10-30,Ga West,cholera,12,22.6,26.1,true
+2023-10-30,Ga West,malaria,59,22.6,26.1,true
+2023-10-30,Tema Metropolitan,cholera,0,22.6,26.1,true
+2023-10-30,Tema Metropolitan,malaria,89,22.6,26.1,true
+2023-11-06,Accra Metropolitan,cholera,0,15.2,27.4,true
+2023-11-06,Accra Metropolitan,malaria,135,15.2,27.4,true
+2023-11-06,Adentan,cholera,0,15.2,27.4,true
+2023-11-06,Adentan,malaria,44,15.2,27.4,true
+2023-11-06,Ashaiman,cholera,,15.2,27.4,true
+2023-11-06,Ashaiman,malaria,78,15.2,27.4,true
+2023-11-06,Ga East,cholera,0,15.2,27.4,true
+2023-11-06,Ga East,malaria,63,15.2,27.4,true
+2023-11-06,Ga West,cholera,22,15.2,27.4,true
+2023-11-06,Ga West,malaria,76,15.2,27.4,true
+2023-11-06,Tema Metropolitan,cholera,0,15.2,27.4,true
+2023-11-06,Tema Metropolitan,malaria,85,15.2,27.4,true
+2023-11-13,Accra Metropolitan,cholera,0,9.7,26.2,true
+2023-11-13,Accra Metropolitan,malaria,113,9.7,26.2,true
+2023-11-13,Adentan,cholera,0,9.7,26.2,true
+2023-11-13,Adentan,malaria,37,9.7,26.2,true
+2023-11-13,Ashaiman,cholera,0,9.7,26.2,true
+2023-11-13,Ashaiman,malaria,73,9.7,26.2,true
+2023-11-13,Ga East,cholera,0,9.7,26.2,true
+2023-11-13,Ga East,malaria,56,9.7,26.2,true
+2023-11-13,Ga West,cholera,2,9.7,26.2,true
+2023-11-13,Ga West,malaria,69,9.7,26.2,true
+2023-11-13,Tema Metropolitan,cholera,0,9.7,26.2,true
+2023-11-13,Tema Metropolitan,malaria,83,9.7,26.2,true
+2023-11-20,Accra Metropolitan,cholera,0,10.7,26.8,true
+2023-11-20,Accra Metropolitan,malaria,117,10.7,26.8,true
+2023-11-20,Adentan,cholera,0,10.7,26.8,true
+2023-11-20,Adentan,malaria,36,10.7,26.8,true
+2023-11-20,Ashaiman,cholera,0,10.7,26.8,true
+2023-11-20,Ashaiman,malaria,61,10.7,26.8,true
+2023-11-20,Ga East,cholera,0,10.7,26.8,true
+2023-11-20,Ga East,malaria,57,10.7,26.8,true
+2023-11-20,Ga West,cholera,5,10.7,26.8,true
+2023-11-20,Ga West,malaria,65,10.7,26.8,true
+2023-11-20,Tema Metropolitan,cholera,0,10.7,26.8,true
+2023-11-20,Tema Metropolitan,malaria,68,10.7,26.8,true
+2023-11-27,Accra Metropolitan,cholera,0,9.0,26.6,true
+2023-11-27,Accra Metropolitan,malaria,107,9.0,26.6,true
+2023-11-27,Adentan,cholera,0,9.0,26.6,true
+2023-11-27,Adentan,malaria,35,9.0,26.6,true
+2023-11-27,Ashaiman,cholera,0,9.0,26.6,true
+2023-11-27,Ashaiman,malaria,75,9.0,26.6,true
+2023-11-27,Ga East,cholera,0,9.0,26.6,true
+2023-11-27,Ga East,malaria,57,9.0,26.6,true
+2023-11-27,Ga West,cholera,0,9.0,26.6,true
+2023-11-27,Ga West,malaria,61,9.0,26.6,true
+2023-11-27,Tema Metropolitan,cholera,0,9.0,26.6,true
+2023-11-27,Tema Metropolitan,malaria,72,9.0,26.6,true
+2023-12-04,Accra Metropolitan,cholera,0,0.0,26.7,true
+2023-12-04,Accra Metropolitan,malaria,104,0.0,26.7,true
+2023-12-04,Adentan,cholera,,0.0,26.7,true
+2023-12-04,Adentan,malaria,39,0.0,26.7,true
+2023-12-04,Ashaiman,cholera,0,0.0,26.7,true
+2023-12-04,Ashaiman,malaria,58,0.0,26.7,true
+2023-12-04,Ga East,cholera,0,0.0,26.7,true
+2023-12-04,Ga East,malaria,48,0.0,26.7,true
+2023-12-04,Ga West,cholera,0,0.0,26.7,true
+2023-12-04,Ga West,malaria,43,0.0,26.7,true
+2023-12-04,Tema Metropolitan,cholera,0,0.0,26.7,true
+2023-12-04,Tema Metropolitan,malaria,85,0.0,26.7,true
+2023-12-11,Accra Metropolitan,cholera,0,0,27.2,true
+2023-12-11,Accra Metropolitan,malaria,97,0,27.2,true
+2023-12-11,Adentan,cholera,0,0,27.2,true
+2023-12-11,Adentan,malaria,30,0,27.2,true
+2023-12-11,Ashaiman,cholera,0,0,27.2,true
+2023-12-11,Ashaiman,malaria,67,0,27.2,true
+2023-12-11,Ga East,cholera,0,0,27.2,true
+2023-12-11,Ga East,malaria,46,0,27.2,true
+2023-12-11,Ga West,cholera,0,0,27.2,true
+2023-12-11,Ga West,malaria,56,0,27.2,true
+2023-12-11,Tema Metropolitan,cholera,,0,27.2,true
+2023-12-11,Tema Metropolitan,malaria,59,0,27.2,true
+2023-12-18,Accra Metropolitan,cholera,0,1.2,27.2,true
+2023-12-18,Accra Metropolitan,malaria,91,1.2,27.2,true
+2023-12-18,Adentan,cholera,0,1.2,27.2,true
+2023-12-18,Adentan,malaria,36,1.2,27.2,true
+2023-12-18,Ashaiman,cholera,0,1.2,27.2,true
+2023-12-18,Ashaiman,malaria,60,1.2,27.2,true
+2023-12-18,Ga East,cholera,0,1.2,27.2,true
+2023-12-18,Ga East,malaria,46,1.2,27.2,true
+2023-12-18,Ga West,cholera,0,1.2,27.2,true
+2023-12-18,Ga West,malaria,51,1.2,27.2,true
+2023-12-18,Tema Metropolitan,cholera,0,1.2,27.2,true
+2023-12-18,Tema Metropolitan,malaria,74,1.2,27.2,true
+2023-12-25,Accra Metropolitan,cholera,,9.0,27.6,true
+2023-12-25,Accra Metropolitan,malaria,115,9.0,27.6,true
+2023-12-25,Adentan,cholera,0,9.0,27.6,true
+2023-12-25,Adentan,malaria,34,9.0,27.6,true
+2023-12-25,Ashaiman,cholera,0,9.0,27.6,true
+2023-12-25,Ashaiman,malaria,46,9.0,27.6,true
+2023-12-25,Ga East,cholera,0,9.0,27.6,true
+2023-12-25,Ga East,malaria,35,9.0,27.6,true
+2023-12-25,Ga West,cholera,0,9.0,27.6,true
+2023-12-25,Ga West,malaria,55,9.0,27.6,true
+2023-12-25,Tema Metropolitan,cholera,0,9.0,27.6,true
+2023-12-25,Tema Metropolitan,malaria,57,9.0,27.6,true
+2024-01-01,Accra Metropolitan,cholera,0,3.0,26.6,true
+2024-01-01,Accra Metropolitan,malaria,34,3.0,26.6,true
+2024-01-01,Adentan,cholera,0,3.0,26.6,true
+2024-01-01,Adentan,malaria,29,3.0,26.6,true
+2024-01-01,Ashaiman,cholera,0,3.0,26.6,true
+2024-01-01,Ashaiman,malaria,52,3.0,26.6,true
+2024-01-01,Ga East,cholera,0,3.0,26.6,true
+2024-01-01,Ga East,malaria,38,3.0,26.6,true
+2024-01-01,Ga West,cholera,0,3.0,26.6,true
+2024-01-01,Ga West,malaria,45,3.0,26.6,true
+2024-01-01,Tema Metropolitan,cholera,0,3.0,26.6,true
+2024-01-01,Tema Metropolitan,malaria,50,3.0,26.6,true
+2024-01-08,Accra Metropolitan,cholera,0,23.7,28.9,true
+2024-01-08,Accra Metropolitan,malaria,71,23.7,28.9,true
+2024-01-08,Adentan,cholera,0,23.7,28.9,true
+2024-01-08,Adentan,malaria,33,23.7,28.9,true
+2024-01-08,Ashaiman,cholera,0,23.7,28.9,true
+2024-01-08,Ashaiman,malaria,68,23.7,28.9,true
+2024-01-08,Ga East,cholera,0,23.7,28.9,true
+2024-01-08,Ga East,malaria,49,23.7,28.9,true
+2024-01-08,Ga West,cholera,0,23.7,28.9,true
+2024-01-08,Ga West,malaria,40,23.7,28.9,true
+2024-01-08,Tema Metropolitan,cholera,0,23.7,28.9,true
+2024-01-08,Tema Metropolitan,malaria,60,23.7,28.9,true
+2024-01-15,Accra Metropolitan,cholera,0,0,27.9,true
+2024-01-15,Accra Metropolitan,malaria,87,0,27.9,true
+2024-01-15,Adentan,cholera,0,0,27.9,true
+2024-01-15,Adentan,malaria,26,0,27.9,true
+2024-01-15,Ashaiman,cholera,0,0,27.9,true
+2024-01-15,Ashaiman,malaria,61,0,27.9,true
+2024-01-15,Ga East,cholera,0,0,27.9,true
+2024-01-15,Ga East,malaria,44,0,27.9,true
+2024-01-15,Ga West,cholera,0,0,27.9,true
+2024-01-15,Ga West,malaria,41,0,27.9,true
+2024-01-15,Tema Metropolitan,cholera,0,0,27.9,true
+2024-01-15,Tema Metropolitan,malaria,63,0,27.9,true
+2024-01-22,Accra Metropolitan,cholera,0,0,29.0,true
+2024-01-22,Accra Metropolitan,malaria,100,0,29.0,true
+2024-01-22,Adentan,cholera,0,0,29.0,true
+2024-01-22,Adentan,malaria,29,0,29.0,true
+2024-01-22,Ashaiman,cholera,0,0,29.0,true
+2024-01-22,Ashaiman,malaria,52,0,29.0,true
+2024-01-22,Ga East,cholera,0,0,29.0,true
+2024-01-22,Ga East,malaria,38,0,29.0,true
+2024-01-22,Ga West,cholera,0,0,29.0,true
+2024-01-22,Ga West,malaria,43,0,29.0,true
+2024-01-22,Tema Metropolitan,cholera,0,0,29.0,true
+2024-01-22,Tema Metropolitan,malaria,74,0,29.0,true
+2024-01-29,Accra Metropolitan,cholera,0,11.1,27.7,true
+2024-01-29,Accra Metropolitan,malaria,89,11.1,27.7,true
+2024-01-29,Adentan,cholera,0,11.1,27.7,true
+2024-01-29,Adentan,malaria,23,11.1,27.7,true
+2024-01-29,Ashaiman,cholera,0,11.1,27.7,true
+2024-01-29,Ashaiman,malaria,64,11.1,27.7,true
+2024-01-29,Ga East,cholera,0,11.1,27.7,true
+2024-01-29,Ga East,malaria,44,11.1,27.7,true
+2024-01-29,Ga West,cholera,0,11.1,27.7,true
+2024-01-29,Ga West,malaria,38,11.1,27.7,true
+2024-01-29,Tema Metropolitan,cholera,0,11.1,27.7,true
+2024-01-29,Tema Metropolitan,malaria,59,11.1,27.7,true
+2024-02-05,Accra Metropolitan,cholera,0,16.4,28.5,true
+2024-02-05,Accra Metropolitan,malaria,112,16.4,28.5,true
+2024-02-05,Adentan,cholera,0,16.4,28.5,true
+2024-02-05,Adentan,malaria,43,16.4,28.5,true
+2024-02-05,Ashaiman,cholera,0,16.4,28.5,true
+2024-02-05,Ashaiman,malaria,66,16.4,28.5,true
+2024-02-05,Ga East,cholera,0,16.4,28.5,true
+2024-02-05,Ga East,malaria,58,16.4,28.5,true
+2024-02-05,Ga West,cholera,0,16.4,28.5,true
+2024-02-05,Ga West,malaria,64,16.4,28.5,true
+2024-02-05,Tema Metropolitan,cholera,0,16.4,28.5,true
+2024-02-05,Tema Metropolitan,malaria,76,16.4,28.5,true
+2024-02-12,Accra Metropolitan,cholera,0,9.0,30.0,true
+2024-02-12,Accra Metropolitan,malaria,94,9.0,30.0,true
+2024-02-12,Adentan,cholera,0,9.0,30.0,true
+2024-02-12,Adentan,malaria,31,9.0,30.0,true
+2024-02-12,Ashaiman,cholera,0,9.0,30.0,true
+2024-02-12,Ashaiman,malaria,44,9.0,30.0,true
+2024-02-12,Ga East,cholera,0,9.0,30.0,true
+2024-02-12,Ga East,malaria,42,9.0,30.0,true
+2024-02-12,Ga West,cholera,0,9.0,30.0,true
+2024-02-12,Ga West,malaria,,9.0,30.0,true
+2024-02-12,Tema Metropolitan,cholera,0,9.0,30.0,true
+2024-02-12,Tema Metropolitan,malaria,47,9.0,30.0,true
+2024-02-19,Accra Metropolitan,cholera,0,11.7,28.0,true
+2024-02-19,Accra Metropolitan,malaria,86,11.7,28.0,true
+2024-02-19,Adentan,cholera,0,11.7,28.0,true
+2024-02-19,Adentan,malaria,25,11.7,28.0,true
+2024-02-19,Ashaiman,cholera,0,11.7,28.0,true
+2024-02-19,Ashaiman,malaria,50,11.7,28.0,true
+2024-02-19,Ga East,cholera,0,11.7,28.0,true
+2024-02-19,Ga East,malaria,46,11.7,28.0,true
+2024-02-19,Ga West,cholera,0,11.7,28.0,true
+2024-02-19,Ga West,malaria,40,11.7,28.0,true
+2024-02-19,Tema Metropolitan,cholera,0,11.7,28.0,true
+2024-02-19,Tema Metropolitan,malaria,63,11.7,28.0,true
+2024-02-26,Accra Metropolitan,cholera,0,16.4,27.7,true
+2024-02-26,Accra Metropolitan,malaria,97,16.4,27.7,true
+2024-02-26,Adentan,cholera,0,16.4,27.7,true
+2024-02-26,Adentan,malaria,36,16.4,27.7,true
+2024-02-26,Ashaiman,cholera,0,16.4,27.7,true
+2024-02-26,Ashaiman,malaria,59,16.4,27.7,true
+2024-02-26,Ga East,cholera,,16.4,27.7,true
+2024-02-26,Ga East,malaria,44,16.4,27.7,true
+2024-02-26,Ga West,cholera,0,16.4,27.7,true
+2024-02-26,Ga West,malaria,54,16.4,27.7,true
+2024-02-26,Tema Metropolitan,cholera,0,16.4,27.7,true
+2024-02-26,Tema Metropolitan,malaria,80,16.4,27.7,true
+2024-03-04,Accra Metropolitan,cholera,0,4.2,28.2,true
+2024-03-04,Accra Metropolitan,malaria,105,4.2,28.2,true
+2024-03-04,Adentan,cholera,0,4.2,28.2,true
+2024-03-04,Adentan,malaria,42,4.2,28.2,true
+2024-03-04,Ashaiman,cholera,0,4.2,28.2,true
+2024-03-04,Ashaiman,malaria,74,4.2,28.2,true
+2024-03-04,Ga East,cholera,0,4.2,28.2,true
+2024-03-04,Ga East,malaria,55,4.2,28.2,true
+2024-03-04,Ga West,cholera,0,4.2,28.2,true
+2024-03-04,Ga West,malaria,57,4.2,28.2,true
+2024-03-04,Tema Metropolitan,cholera,0,4.2,28.2,true
+2024-03-04,Tema Metropolitan,malaria,73,4.2,28.2,true
+2024-03-11,Accra Metropolitan,cholera,0,0,28.7,true
+2024-03-11,Accra Metropolitan,malaria,90,0,28.7,true
+2024-03-11,Adentan,cholera,0,0,28.7,true
+2024-03-11,Adentan,malaria,33,0,28.7,true
+2024-03-11,Ashaiman,cholera,0,0,28.7,true
+2024-03-11,Ashaiman,malaria,57,0,28.7,true
+2024-03-11,Ga East,cholera,0,0,28.7,true
+2024-03-11,Ga East,malaria,38,0,28.7,true
+2024-03-11,Ga West,cholera,0,0,28.7,true
+2024-03-11,Ga West,malaria,52,0,28.7,true
+2024-03-11,Tema Metropolitan,cholera,0,0,28.7,true
+2024-03-11,Tema Metropolitan,malaria,,0,28.7,true
+2024-03-18,Accra Metropolitan,cholera,0,0.8,28.8,true
+2024-03-18,Accra Metropolitan,malaria,112,0.8,28.8,true
+2024-03-18,Adentan,cholera,0,0.8,28.8,true
+2024-03-18,Adentan,malaria,,0.8,28.8,true
+2024-03-18,Ashaiman,cholera,0,0.8,28.8,true
+2024-03-18,Ashaiman,malaria,59,0.8,28.8,true
+2024-03-18,Ga East,cholera,0,0.8,28.8,true
+2024-03-18,Ga East,malaria,46,0.8,28.8,true
+2024-03-18,Ga West,cholera,0,0.8,28.8,true
+2024-03-18,Ga West,malaria,48,0.8,28.8,true
+2024-03-18,Tema Metropolitan,cholera,0,0.8,28.8,true
+2024-03-18,Tema Metropolitan,malaria,75,0.8,28.8,true
+2024-03-25,Accra Metropolitan,cholera,0,12.7,29.0,true
+2024-03-25,Accra Metropolitan,malaria,125,12.7,29.0,true
+2024-03-25,Adentan,cholera,0,12.7,29.0,true
+2024-03-25,Adentan,malaria,37,12.7,29.0,true
+2024-03-25,Ashaiman,cholera,0,12.7,29.0,true
+2024-03-25,Ashaiman,malaria,69,12.7,29.0,true
+2024-03-25,Ga East,cholera,0,12.7,29.0,true
+2024-03-25,Ga East,malaria,50,12.7,29.0,true
+2024-03-25,Ga West,cholera,0,12.7,29.0,true
+2024-03-25,Ga West,malaria,50,12.7,29.0,true
+2024-03-25,Tema Metropolitan,cholera,0,12.7,29.0,true
+2024-03-25,Tema Metropolitan,malaria,70,12.7,29.0,true
+2024-04-01,Accra Metropolitan,cholera,0,0,28.2,true
+2024-04-01,Accra Metropolitan,malaria,86,0,28.2,true
+2024-04-01,Adentan,cholera,0,0,28.2,true
+2024-04-01,Adentan,malaria,30,0,28.2,true
+2024-04-01,Ashaiman,cholera,0,0,28.2,true
+2024-04-01,Ashaiman,malaria,70,0,28.2,true
+2024-04-01,Ga East,cholera,0,0,28.2,true
+2024-04-01,Ga East,malaria,37,0,28.2,true
+2024-04-01,Ga West,cholera,0,0,28.2,true
+2024-04-01,Ga West,malaria,47,0,28.2,true
+2024-04-01,Tema Metropolitan,cholera,0,0,28.2,true
+2024-04-01,Tema Metropolitan,malaria,52,0,28.2,true
+2024-04-08,Accra Metropolitan,cholera,0,6.4,27.4,true
+2024-04-08,Accra Metropolitan,malaria,89,6.4,27.4,true
+2024-04-08,Adentan,cholera,0,6.4,27.4,true
+2024-04-08,Adentan,malaria,29,6.4,27.4,true
+2024-04-08,Ashaiman,cholera,0,6.4,27.4,true
+2024-04-08,Ashaiman,malaria,46,6.4,27.4,true
+2024-04-08,Ga East,cholera,0,6.4,27.4,true
+2024-04-08,Ga East,malaria,36,6.4,27.4,true
+2024-04-08,Ga West,cholera,0,6.4,27.4,true
+2024-04-08,Ga West,malaria,44,6.4,27.4,true
+2024-04-08,Tema Metropolitan,cholera,0,6.4,27.4,true
+2024-04-08,Tema Metropolitan,malaria,59,6.4,27.4,true
+2024-04-15,Accra Metropolitan,cholera,0,9.8,27.9,true
+2024-04-15,Accra Metropolitan,malaria,71,9.8,27.9,true
+2024-04-15,Adentan,cholera,0,9.8,27.9,true
+2024-04-15,Adentan,malaria,24,9.8,27.9,true
+2024-04-15,Ashaiman,cholera,0,9.8,27.9,true
+2024-04-15,Ashaiman,malaria,33,9.8,27.9,true
+2024-04-15,Ga East,cholera,0,9.8,27.9,true
+2024-04-15,Ga East,malaria,38,9.8,27.9,true
+2024-04-15,Ga West,cholera,0,9.8,27.9,true
+2024-04-15,Ga West,malaria,37,9.8,27.9,true
+2024-04-15,Tema Metropolitan,cholera,0,9.8,27.9,true
+2024-04-15,Tema Metropolitan,malaria,55,9.8,27.9,true
+2024-04-22,Accra Metropolitan,cholera,0,8.8,28.6,true
+2024-04-22,Accra Metropolitan,malaria,124,8.8,28.6,true
+2024-04-22,Adentan,cholera,0,8.8,28.6,true
+2024-04-22,Adentan,malaria,37,8.8,28.6,true
+2024-04-22,Ashaiman,cholera,0,8.8,28.6,true
+2024-04-22,Ashaiman,malaria,54,8.8,28.6,true
+2024-04-22,Ga East,cholera,0,8.8,28.6,true
+2024-04-22,Ga East,malaria,46,8.8,28.6,true
+2024-04-22,Ga West,cholera,0,8.8,28.6,true
+2024-04-22,Ga West,malaria,46,8.8,28.6,true
+2024-04-22,Tema Metropolitan,cholera,0,8.8,28.6,true
+2024-04-22,Tema Metropolitan,malaria,65,8.8,28.6,true
+2024-04-29,Accra Metropolitan,cholera,0,23.4,28.1,true
+2024-04-29,Accra Metropolitan,malaria,97,23.4,28.1,true
+2024-04-29,Adentan,cholera,0,23.4,28.1,true
+2024-04-29,Adentan,malaria,32,23.4,28.1,true
+2024-04-29,Ashaiman,cholera,0,23.4,28.1,true
+2024-04-29,Ashaiman,malaria,,23.4,28.1,true
+2024-04-29,Ga East,cholera,0,23.4,28.1,true
+2024-04-29,Ga East,malaria,32,23.4,28.1,true
+2024-04-29,Ga West,cholera,0,23.4,28.1,true
+2024-04-29,Ga West,malaria,29,23.4,28.1,true
+2024-04-29,Tema Metropolitan,cholera,0,23.4,28.1,true
+2024-04-29,Tema Metropolitan,malaria,62,23.4,28.1,true
+2024-05-06,Accra Metropolitan,cholera,0,31.7,26.7,true
+2024-05-06,Accra Metropolitan,malaria,97,31.7,26.7,true
+2024-05-06,Adentan,cholera,0,31.7,26.7,true
+2024-05-06,Adentan,malaria,36,31.7,26.7,true
+2024-05-06,Ashaiman,cholera,0,31.7,26.7,true
+2024-05-06,Ashaiman,malaria,70,31.7,26.7,true
+2024-05-06,Ga East,cholera,0,31.7,26.7,true
+2024-05-06,Ga East,malaria,38,31.7,26.7,true
+2024-05-06,Ga West,cholera,0,31.7,26.7,true
+2024-05-06,Ga West,malaria,40,31.7,26.7,true
+2024-05-06,Tema Metropolitan,cholera,0,31.7,26.7,true
+2024-05-06,Tema Metropolitan,malaria,60,31.7,26.7,true
+2024-05-13,Accra Metropolitan,cholera,,57.8,27.5,true
+2024-05-13,Accra Metropolitan,malaria,106,57.8,27.5,true
+2024-05-13,Adentan,cholera,0,57.8,27.5,true
+2024-05-13,Adentan,malaria,31,57.8,27.5,true
+2024-05-13,Ashaiman,cholera,0,57.8,27.5,true
+2024-05-13,Ashaiman,malaria,70,57.8,27.5,true
+2024-05-13,Ga East,cholera,0,57.8,27.5,true
+2024-05-13,Ga East,malaria,47,57.8,27.5,true
+2024-05-13,Ga West,cholera,0,57.8,27.5,true
+2024-05-13,Ga West,malaria,46,57.8,27.5,true
+2024-05-13,Tema Metropolitan,cholera,0,57.8,27.5,true
+2024-05-13,Tema Metropolitan,malaria,51,57.8,27.5,true
+2024-05-20,Accra Metropolitan,cholera,0,56.7,28.1,true
+2024-05-20,Accra Metropolitan,malaria,102,56.7,28.1,true
+2024-05-20,Adentan,cholera,0,56.7,28.1,true
+2024-05-20,Adentan,malaria,33,56.7,28.1,true
+2024-05-20,Ashaiman,cholera,0,56.7,28.1,true
+2024-05-20,Ashaiman,malaria,52,56.7,28.1,true
+2024-05-20,Ga East,cholera,0,56.7,28.1,true
+2024-05-20,Ga East,malaria,40,56.7,28.1,true
+2024-05-20,Ga West,cholera,0,56.7,28.1,true
+2024-05-20,Ga West,malaria,51,56.7,28.1,true
+2024-05-20,Tema Metropolitan,cholera,0,56.7,28.1,true
+2024-05-20,Tema Metropolitan,malaria,62,56.7,28.1,true
+2024-05-27,Accra Metropolitan,cholera,0,56.5,28.2,true
+2024-05-27,Accra Metropolitan,malaria,117,56.5,28.2,true
+2024-05-27,Adentan,cholera,0,56.5,28.2,true
+2024-05-27,Adentan,malaria,45,56.5,28.2,true
+2024-05-27,Ashaiman,cholera,0,56.5,28.2,true
+2024-05-27,Ashaiman,malaria,70,56.5,28.2,true
+2024-05-27,Ga East,cholera,0,56.5,28.2,true
+2024-05-27,Ga East,malaria,52,56.5,28.2,true
+2024-05-27,Ga West,cholera,0,56.5,28.2,true
+2024-05-27,Ga West,malaria,63,56.5,28.2,true
+2024-05-27,Tema Metropolitan,cholera,0,56.5,28.2,true
+2024-05-27,Tema Metropolitan,malaria,75,56.5,28.2,true
+2024-06-03,Accra Metropolitan,cholera,0,60.5,27.3,true
+2024-06-03,Accra Metropolitan,malaria,133,60.5,27.3,true
+2024-06-03,Adentan,cholera,0,60.5,27.3,true
+2024-06-03,Adentan,malaria,46,60.5,27.3,true
+2024-06-03,Ashaiman,cholera,0,60.5,27.3,true
+2024-06-03,Ashaiman,malaria,79,60.5,27.3,true
+2024-06-03,Ga East,cholera,0,60.5,27.3,true
+2024-06-03,Ga East,malaria,65,60.5,27.3,true
+2024-06-03,Ga West,cholera,0,60.5,27.3,true
+2024-06-03,Ga West,malaria,71,60.5,27.3,true
+2024-06-03,Tema Metropolitan,cholera,0,60.5,27.3,true
+2024-06-03,Tema Metropolitan,malaria,77,60.5,27.3,true
+2024-06-10,Accra Metropolitan,cholera,0,54.7,27.0,true
+2024-06-10,Accra Metropolitan,malaria,166,54.7,27.0,true
+2024-06-10,Adentan,cholera,0,54.7,27.0,true
+2024-06-10,Adentan,malaria,59,54.7,27.0,true
+2024-06-10,Ashaiman,cholera,0,54.7,27.0,true
+2024-06-10,Ashaiman,malaria,91,54.7,27.0,true
+2024-06-10,Ga East,cholera,0,54.7,27.0,true
+2024-06-10,Ga East,malaria,80,54.7,27.0,true
+2024-06-10,Ga West,cholera,0,54.7,27.0,true
+2024-06-10,Ga West,malaria,92,54.7,27.0,true
+2024-06-10,Tema Metropolitan,cholera,0,54.7,27.0,true
+2024-06-10,Tema Metropolitan,malaria,109,54.7,27.0,true
+2024-06-17,Accra Metropolitan,cholera,0,59.3,26.0,true
+2024-06-17,Accra Metropolitan,malaria,151,59.3,26.0,true
+2024-06-17,Adentan,cholera,0,59.3,26.0,true
+2024-06-17,Adentan,malaria,53,59.3,26.0,true
+2024-06-17,Ashaiman,cholera,0,59.3,26.0,true
+2024-06-17,Ashaiman,malaria,108,59.3,26.0,true
+2024-06-17,Ga East,cholera,0,59.3,26.0,true
+2024-06-17,Ga East,malaria,88,59.3,26.0,true
+2024-06-17,Ga West,cholera,0,59.3,26.0,true
+2024-06-17,Ga West,malaria,,59.3,26.0,true
+2024-06-17,Tema Metropolitan,cholera,0,59.3,26.0,true
+2024-06-17,Tema Metropolitan,malaria,111,59.3,26.0,true
+2024-06-24,Accra Metropolitan,cholera,0,34.7,26.0,true
+2024-06-24,Accra Metropolitan,malaria,178,34.7,26.0,true
+2024-06-24,Adentan,cholera,0,34.7,26.0,true
+2024-06-24,Adentan,malaria,57,34.7,26.0,true
+2024-06-24,Ashaiman,cholera,0,34.7,26.0,true
+2024-06-24,Ashaiman,malaria,104,34.7,26.0,true
+2024-06-24,Ga East,cholera,0,34.7,26.0,true
+2024-06-24,Ga East,malaria,65,34.7,26.0,true
+2024-06-24,Ga West,cholera,0,34.7,26.0,true
+2024-06-24,Ga West,malaria,79,34.7,26.0,true
+2024-06-24,Tema Metropolitan,cholera,0,34.7,26.0,true
+2024-06-24,Tema Metropolitan,malaria,119,34.7,26.0,true
+2024-07-01,Accra Metropolitan,cholera,0,26.5,26.3,true
+2024-07-01,Accra Metropolitan,malaria,186,26.5,26.3,true
+2024-07-01,Adentan,cholera,0,26.5,26.3,true
+2024-07-01,Adentan,malaria,53,26.5,26.3,true
+2024-07-01,Ashaiman,cholera,,26.5,26.3,true
+2024-07-01,Ashaiman,malaria,102,26.5,26.3,true
+2024-07-01,Ga East,cholera,0,26.5,26.3,true
+2024-07-01,Ga East,malaria,82,26.5,26.3,true
+2024-07-01,Ga West,cholera,0,26.5,26.3,true
+2024-07-01,Ga West,malaria,92,26.5,26.3,true
+2024-07-01,Tema Metropolitan,cholera,0,26.5,26.3,true
+2024-07-01,Tema Metropolitan,malaria,131,26.5,26.3,true
+2024-07-08,Accra Metropolitan,cholera,0,23.6,26.4,true
+2024-07-08,Accra Metropolitan,malaria,176,23.6,26.4,true
+2024-07-08,Adentan,cholera,0,23.6,26.4,true
+2024-07-08,Adentan,malaria,54,23.6,26.4,true
+2024-07-08,Ashaiman,cholera,0,23.6,26.4,true
+2024-07-08,Ashaiman,malaria,79,23.6,26.4,true
+2024-07-08,Ga East,cholera,0,23.6,26.4,true
+2024-07-08,Ga East,malaria,74,23.6,26.4,true
+2024-07-08,Ga West,cholera,0,23.6,26.4,true
+2024-07-08,Ga West,malaria,89,23.6,26.4,true
+2024-07-08,Tema Metropolitan,cholera,0,23.6,26.4,true
+2024-07-08,Tema Metropolitan,malaria,118,23.6,26.4,true
+2024-07-15,Accra Metropolitan,cholera,0,5.5,26.3,true
+2024-07-15,Accra Metropolitan,malaria,163,5.5,26.3,true
+2024-07-15,Adentan,cholera,0,5.5,26.3,true
+2024-07-15,Adentan,malaria,62,5.5,26.3,true
+2024-07-15,Ashaiman,cholera,0,5.5,26.3,true
+2024-07-15,Ashaiman,malaria,105,5.5,26.3,true
+2024-07-15,Ga East,cholera,0,5.5,26.3,true
+2024-07-15,Ga East,malaria,72,5.5,26.3,true
+2024-07-15,Ga West,cholera,0,5.5,26.3,true
+2024-07-15,Ga West,malaria,95,5.5,26.3,true
+2024-07-15,Tema Metropolitan,cholera,0,5.5,26.3,true
+2024-07-15,Tema Metropolitan,malaria,122,5.5,26.3,true
+2024-07-22,Accra Metropolitan,cholera,0,5.5,25.6,true
+2024-07-22,Accra Metropolitan,malaria,,5.5,25.6,true
+2024-07-22,Adentan,cholera,0,5.5,25.6,true
+2024-07-22,Adentan,malaria,38,5.5,25.6,true
+2024-07-22,Ashaiman,cholera,0,5.5,25.6,true
+2024-07-22,Ashaiman,malaria,83,5.5,25.6,true
+2024-07-22,Ga East,cholera,0,5.5,25.6,true
+2024-07-22,Ga East,malaria,63,5.5,25.6,true
+2024-07-22,Ga West,cholera,0,5.5,25.6,true
+2024-07-22,Ga West,malaria,59,5.5,25.6,true
+2024-07-22,Tema Metropolitan,cholera,0,5.5,25.6,true
+2024-07-22,Tema Metropolitan,malaria,85,5.5,25.6,true
+2024-07-29,Accra Metropolitan,cholera,0,0,25.2,true
+2024-07-29,Accra Metropolitan,malaria,119,0,25.2,true
+2024-07-29,Adentan,cholera,0,0,25.2,true
+2024-07-29,Adentan,malaria,41,0,25.2,true
+2024-07-29,Ashaiman,cholera,0,0,25.2,true
+2024-07-29,Ashaiman,malaria,77,0,25.2,true
+2024-07-29,Ga East,cholera,0,0,25.2,true
+2024-07-29,Ga East,malaria,52,0,25.2,true
+2024-07-29,Ga West,cholera,0,0,25.2,true
+2024-07-29,Ga West,malaria,55,0,25.2,true
+2024-07-29,Tema Metropolitan,cholera,0,0,25.2,true
+2024-07-29,Tema Metropolitan,malaria,96,0,25.2,true
+2024-08-05,Accra Metropolitan,cholera,0,0,25.3,true
+2024-08-05,Accra Metropolitan,malaria,151,0,25.3,true
+2024-08-05,Adentan,cholera,0,0,25.3,true
+2024-08-05,Adentan,malaria,39,0,25.3,true
+2024-08-05,Ashaiman,cholera,0,0,25.3,true
+2024-08-05,Ashaiman,malaria,67,0,25.3,true
+2024-08-05,Ga East,cholera,0,0,25.3,true
+2024-08-05,Ga East,malaria,,0,25.3,true
+2024-08-05,Ga West,cholera,0,0,25.3,true
+2024-08-05,Ga West,malaria,64,0,25.3,true
+2024-08-05,Tema Metropolitan,cholera,0,0,25.3,true
+2024-08-05,Tema Metropolitan,malaria,90,0,25.3,true
+2024-08-12,Accra Metropolitan,cholera,0,0.6,25.0,true
+2024-08-12,Accra Metropolitan,malaria,80,0.6,25.0,true
+2024-08-12,Adentan,cholera,0,0.6,25.0,true
+2024-08-12,Adentan,malaria,27,0.6,25.0,true
+2024-08-12,Ashaiman,cholera,0,0.6,25.0,true
+2024-08-12,Ashaiman,malaria,46,0.6,25.0,true
+2024-08-12,Ga East,cholera,0,0.6,25.0,true
+2024-08-12,Ga East,malaria,41,0.6,25.0,true
+2024-08-12,Ga West,cholera,0,0.6,25.0,true
+2024-08-12,Ga West,malaria,41,0.6,25.0,true
+2024-08-12,Tema Metropolitan,cholera,0,0.6,25.0,true
+2024-08-12,Tema Metropolitan,malaria,52,0.6,25.0,true
+2024-08-19,Accra Metropolitan,cholera,0,8.5,25.9,true
+2024-08-19,Accra Metropolitan,malaria,86,8.5,25.9,true
+2024-08-19,Adentan,cholera,0,8.5,25.9,true
+2024-08-19,Adentan,malaria,,8.5,25.9,true
+2024-08-19,Ashaiman,cholera,0,8.5,25.9,true
+2024-08-19,Ashaiman,malaria,58,8.5,25.9,true
+2024-08-19,Ga East,cholera,0,8.5,25.9,true
+2024-08-19,Ga East,malaria,33,8.5,25.9,true
+2024-08-19,Ga West,cholera,0,8.5,25.9,true
+2024-08-19,Ga West,malaria,47,8.5,25.9,true
+2024-08-19,Tema Metropolitan,cholera,0,8.5,25.9,true
+2024-08-19,Tema Metropolitan,malaria,65,8.5,25.9,true
+2024-08-26,Accra Metropolitan,cholera,0,15.1,24.4,true
+2024-08-26,Accra Metropolitan,malaria,80,15.1,24.4,true
+2024-08-26,Adentan,cholera,0,15.1,24.4,true
+2024-08-26,Adentan,malaria,34,15.1,24.4,true
+2024-08-26,Ashaiman,cholera,0,15.1,24.4,true
+2024-08-26,Ashaiman,malaria,51,15.1,24.4,true
+2024-08-26,Ga East,cholera,0,15.1,24.4,true
+2024-08-26,Ga East,malaria,35,15.1,24.4,true
+2024-08-26,Ga West,cholera,0,15.1,24.4,true
+2024-08-26,Ga West,malaria,36,15.1,24.4,true
+2024-08-26,Tema Metropolitan,cholera,0,15.1,24.4,true
+2024-08-26,Tema Metropolitan,malaria,59,15.1,24.4,true
+2024-09-02,Accra Metropolitan,cholera,0,6.7,25.3,true
+2024-09-02,Accra Metropolitan,malaria,87,6.7,25.3,true
+2024-09-02,Adentan,cholera,0,6.7,25.3,true
+2024-09-02,Adentan,malaria,31,6.7,25.3,true
+2024-09-02,Ashaiman,cholera,0,6.7,25.3,true
+2024-09-02,Ashaiman,malaria,47,6.7,25.3,true
+2024-09-02,Ga East,cholera,0,6.7,25.3,true
+2024-09-02,Ga East,malaria,40,6.7,25.3,true
+2024-09-02,Ga West,cholera,0,6.7,25.3,true
+2024-09-02,Ga West,malaria,27,6.7,25.3,true
+2024-09-02,Tema Metropolitan,cholera,0,6.7,25.3,true
+2024-09-02,Tema Metropolitan,malaria,45,6.7,25.3,true
+2024-09-09,Accra Metropolitan,cholera,0,12.2,25.7,true
+2024-09-09,Accra Metropolitan,malaria,100,12.2,25.7,true
+2024-09-09,Adentan,cholera,0,12.2,25.7,true
+2024-09-09,Adentan,malaria,26,12.2,25.7,true
+2024-09-09,Ashaiman,cholera,0,12.2,25.7,true
+2024-09-09,Ashaiman,malaria,40,12.2,25.7,true
+2024-09-09,Ga East,cholera,0,12.2,25.7,true
+2024-09-09,Ga East,malaria,34,12.2,25.7,true
+2024-09-09,Ga West,cholera,0,12.2,25.7,true
+2024-09-09,Ga West,malaria,40,12.2,25.7,true
+2024-09-09,Tema Metropolitan,cholera,0,12.2,25.7,true
+2024-09-09,Tema Metropolitan,malaria,70,12.2,25.7,true
+2024-09-16,Accra Metropolitan,cholera,0,17.4,26.3,true
+2024-09-16,Accra Metropolitan,malaria,111,17.4,26.3,true
+2024-09-16,Adentan,cholera,0,17.4,26.3,true
+2024-09-16,Adentan,malaria,30,17.4,26.3,true
+2024-09-16,Ashaiman,cholera,0,17.4,26.3,true
+2024-09-16,Ashaiman,malaria,56,17.4,26.3,true
+2024-09-16,Ga East,cholera,0,17.4,26.3,true
+2024-09-16,Ga East,malaria,51,17.4,26.3,true
+2024-09-16,Ga West,cholera,0,17.4,26.3,true
+2024-09-16,Ga West,malaria,47,17.4,26.3,true
+2024-09-16,Tema Metropolitan,cholera,0,17.4,26.3,true
+2024-09-16,Tema Metropolitan,malaria,55,17.4,26.3,true
+2024-09-23,Accra Metropolitan,cholera,0,32.9,25.6,true
+2024-09-23,Accra Metropolitan,malaria,130,32.9,25.6,true
+2024-09-23,Adentan,cholera,0,32.9,25.6,true
+2024-09-23,Adentan,malaria,35,32.9,25.6,true
+2024-09-23,Ashaiman,cholera,0,32.9,25.6,true
+2024-09-23,Ashaiman,malaria,69,32.9,25.6,true
+2024-09-23,Ga East,cholera,0,32.9,25.6,true
+2024-09-23,Ga East,malaria,49,32.9,25.6,true
+2024-09-23,Ga West,cholera,0,32.9,25.6,true
+2024-09-23,Ga West,malaria,63,32.9,25.6,true
+2024-09-23,Tema Metropolitan,cholera,0,32.9,25.6,true
+2024-09-23,Tema Metropolitan,malaria,63,32.9,25.6,true
+2024-09-30,Accra Metropolitan,cholera,0,39.0,26.2,true
+2024-09-30,Accra Metropolitan,malaria,66,39.0,26.2,true
+2024-09-30,Adentan,cholera,0,39.0,26.2,true
+2024-09-30,Adentan,malaria,24,39.0,26.2,true
+2024-09-30,Ashaiman,cholera,0,39.0,26.2,true
+2024-09-30,Ashaiman,malaria,59,39.0,26.2,true
+2024-09-30,Ga East,cholera,0,39.0,26.2,true
+2024-09-30,Ga East,malaria,43,39.0,26.2,true
+2024-09-30,Ga West,cholera,0,39.0,26.2,true
+2024-09-30,Ga West,malaria,51,39.0,26.2,true
+2024-09-30,Tema Metropolitan,cholera,0,39.0,26.2,true
+2024-09-30,Tema Metropolitan,malaria,69,39.0,26.2,true
+2024-10-07,Accra Metropolitan,cholera,0,37.2,25.6,true
+2024-10-07,Accra Metropolitan,malaria,107,37.2,25.6,true
+2024-10-07,Adentan,cholera,0,37.2,25.6,true
+2024-10-07,Adentan,malaria,,37.2,25.6,true
+2024-10-07,Ashaiman,cholera,0,37.2,25.6,true
+2024-10-07,Ashaiman,malaria,64,37.2,25.6,true
+2024-10-07,Ga East,cholera,0,37.2,25.6,true
+2024-10-07,Ga East,malaria,51,37.2,25.6,true
+2024-10-07,Ga West,cholera,0,37.2,25.6,true
+2024-10-07,Ga West,malaria,57,37.2,25.6,true
+2024-10-07,Tema Metropolitan,cholera,0,37.2,25.6,true
+2024-10-07,Tema Metropolitan,malaria,74,37.2,25.6,true
+2024-10-14,Accra Metropolitan,cholera,24,23.8,25.5,true
+2024-10-14,Accra Metropolitan,malaria,127,23.8,25.5,true
+2024-10-14,Adentan,cholera,0,23.8,25.5,true
+2024-10-14,Adentan,malaria,32,23.8,25.5,true
+2024-10-14,Ashaiman,cholera,0,23.8,25.5,true
+2024-10-14,Ashaiman,malaria,54,23.8,25.5,true
+2024-10-14,Ga East,cholera,0,23.8,25.5,true
+2024-10-14,Ga East,malaria,49,23.8,25.5,true
+2024-10-14,Ga West,cholera,0,23.8,25.5,true
+2024-10-14,Ga West,malaria,66,23.8,25.5,true
+2024-10-14,Tema Metropolitan,cholera,0,23.8,25.5,true
+2024-10-14,Tema Metropolitan,malaria,62,23.8,25.5,true
+2024-10-21,Accra Metropolitan,cholera,24,31.5,25.7,true
+2024-10-21,Accra Metropolitan,malaria,136,31.5,25.7,true
+2024-10-21,Adentan,cholera,0,31.5,25.7,true
+2024-10-21,Adentan,malaria,40,31.5,25.7,true
+2024-10-21,Ashaiman,cholera,0,31.5,25.7,true
+2024-10-21,Ashaiman,malaria,98,31.5,25.7,true
+2024-10-21,Ga East,cholera,0,31.5,25.7,true
+2024-10-21,Ga East,malaria,58,31.5,25.7,true
+2024-10-21,Ga West,cholera,0,31.5,25.7,true
+2024-10-21,Ga West,malaria,62,31.5,25.7,true
+2024-10-21,Tema Metropolitan,cholera,0,31.5,25.7,true
+2024-10-21,Tema Metropolitan,malaria,91,31.5,25.7,true
+2024-10-28,Accra Metropolitan,cholera,9,19.1,26.9,true
+2024-10-28,Accra Metropolitan,malaria,161,19.1,26.9,true
+2024-10-28,Adentan,cholera,0,19.1,26.9,true
+2024-10-28,Adentan,malaria,51,19.1,26.9,true
+2024-10-28,Ashaiman,cholera,0,19.1,26.9,true
+2024-10-28,Ashaiman,malaria,92,19.1,26.9,true
+2024-10-28,Ga East,cholera,4,19.1,26.9,true
+2024-10-28,Ga East,malaria,73,19.1,26.9,true
+2024-10-28,Ga West,cholera,0,19.1,26.9,true
+2024-10-28,Ga West,malaria,76,19.1,26.9,true
+2024-10-28,Tema Metropolitan,cholera,0,19.1,26.9,true
+2024-10-28,Tema Metropolitan,malaria,100,19.1,26.9,true
+2024-11-04,Accra Metropolitan,cholera,8,19.9,26.8,true
+2024-11-04,Accra Metropolitan,malaria,127,19.9,26.8,true
+2024-11-04,Adentan,cholera,0,19.9,26.8,true
+2024-11-04,Adentan,malaria,48,19.9,26.8,true
+2024-11-04,Ashaiman,cholera,0,19.9,26.8,true
+2024-11-04,Ashaiman,malaria,83,19.9,26.8,true
+2024-11-04,Ga East,cholera,24,19.9,26.8,true
+2024-11-04,Ga East,malaria,64,19.9,26.8,true
+2024-11-04,Ga West,cholera,0,19.9,26.8,true
+2024-11-04,Ga West,malaria,76,19.9,26.8,true
+2024-11-04,Tema Metropolitan,cholera,0,19.9,26.8,true
+2024-11-04,Tema Metropolitan,malaria,104,19.9,26.8,true
+2024-11-11,Accra Metropolitan,cholera,22,6.6,26.7,true
+2024-11-11,Accra Metropolitan,malaria,107,6.6,26.7,true
+2024-11-11,Adentan,cholera,0,6.6,26.7,true
+2024-11-11,Adentan,malaria,38,6.6,26.7,true
+2024-11-11,Ashaiman,cholera,0,6.6,26.7,true
+2024-11-11,Ashaiman,malaria,51,6.6,26.7,true
+2024-11-11,Ga East,cholera,29,6.6,26.7,true
+2024-11-11,Ga East,malaria,54,6.6,26.7,true
+2024-11-11,Ga West,cholera,0,6.6,26.7,true
+2024-11-11,Ga West,malaria,58,6.6,26.7,true
+2024-11-11,Tema Metropolitan,cholera,0,6.6,26.7,true
+2024-11-11,Tema Metropolitan,malaria,88,6.6,26.7,true
+2024-11-18,Accra Metropolitan,cholera,27,21.2,28.3,true
+2024-11-18,Accra Metropolitan,malaria,134,21.2,28.3,true
+2024-11-18,Adentan,cholera,0,21.2,28.3,true
+2024-11-18,Adentan,malaria,50,21.2,28.3,true
+2024-11-18,Ashaiman,cholera,0,21.2,28.3,true
+2024-11-18,Ashaiman,malaria,69,21.2,28.3,true
+2024-11-18,Ga East,cholera,25,21.2,28.3,true
+2024-11-18,Ga East,malaria,65,21.2,28.3,true
+2024-11-18,Ga West,cholera,0,21.2,28.3,true
+2024-11-18,Ga West,malaria,68,21.2,28.3,true
+2024-11-18,Tema Metropolitan,cholera,0,21.2,28.3,true
+2024-11-18,Tema Metropolitan,malaria,84,21.2,28.3,true
+2024-11-25,Accra Metropolitan,cholera,0,2.3,26.8,true
+2024-11-25,Accra Metropolitan,malaria,116,2.3,26.8,true
+2024-11-25,Adentan,cholera,0,2.3,26.8,true
+2024-11-25,Adentan,malaria,40,2.3,26.8,true
+2024-11-25,Ashaiman,cholera,0,2.3,26.8,true
+2024-11-25,Ashaiman,malaria,73,2.3,26.8,true
+2024-11-25,Ga East,cholera,13,2.3,26.8,true
+2024-11-25,Ga East,malaria,54,2.3,26.8,true
+2024-11-25,Ga West,cholera,0,2.3,26.8,true
+2024-11-25,Ga West,malaria,57,2.3,26.8,true
+2024-11-25,Tema Metropolitan,cholera,0,2.3,26.8,true
+2024-11-25,Tema Metropolitan,malaria,78,2.3,26.8,true
+2024-12-02,Accra Metropolitan,cholera,0,17.8,27.3,true
+2024-12-02,Accra Metropolitan,malaria,107,17.8,27.3,true
+2024-12-02,Adentan,cholera,0,17.8,27.3,true
+2024-12-02,Adentan,malaria,40,17.8,27.3,true
+2024-12-02,Ashaiman,cholera,0,17.8,27.3,true
+2024-12-02,Ashaiman,malaria,,17.8,27.3,true
+2024-12-02,Ga East,cholera,6,17.8,27.3,true
+2024-12-02,Ga East,malaria,54,17.8,27.3,true
+2024-12-02,Ga West,cholera,0,17.8,27.3,true
+2024-12-02,Ga West,malaria,53,17.8,27.3,true
+2024-12-02,Tema Metropolitan,cholera,0,17.8,27.3,true
+2024-12-02,Tema Metropolitan,malaria,73,17.8,27.3,true
+2024-12-09,Accra Metropolitan,cholera,0,5.9,27.3,true
+2024-12-09,Accra Metropolitan,malaria,77,5.9,27.3,true
+2024-12-09,Adentan,cholera,0,5.9,27.3,true
+2024-12-09,Adentan,malaria,36,5.9,27.3,true
+2024-12-09,Ashaiman,cholera,0,5.9,27.3,true
+2024-12-09,Ashaiman,malaria,53,5.9,27.3,true
+2024-12-09,Ga East,cholera,0,5.9,27.3,true
+2024-12-09,Ga East,malaria,34,5.9,27.3,true
+2024-12-09,Ga West,cholera,0,5.9,27.3,true
+2024-12-09,Ga West,malaria,41,5.9,27.3,true
+2024-12-09,Tema Metropolitan,cholera,0,5.9,27.3,true
+2024-12-09,Tema Metropolitan,malaria,57,5.9,27.3,true
+2024-12-16,Accra Metropolitan,cholera,0,0.9,27.2,true
+2024-12-16,Accra Metropolitan,malaria,112,0.9,27.2,true
+2024-12-16,Adentan,cholera,0,0.9,27.2,true
+2024-12-16,Adentan,malaria,40,0.9,27.2,true
+2024-12-16,Ashaiman,cholera,0,0.9,27.2,true
+2024-12-16,Ashaiman,malaria,55,0.9,27.2,true
+2024-12-16,Ga East,cholera,0,0.9,27.2,true
+2024-12-16,Ga East,malaria,56,0.9,27.2,true
+2024-12-16,Ga West,cholera,0,0.9,27.2,true
+2024-12-16,Ga West,malaria,59,0.9,27.2,true
+2024-12-16,Tema Metropolitan,cholera,0,0.9,27.2,true
+2024-12-16,Tema Metropolitan,malaria,80,0.9,27.2,true
+2024-12-23,Accra Metropolitan,cholera,0,0,28.7,true
+2024-12-23,Accra Metropolitan,malaria,96,0,28.7,true
+2024-12-23,Adentan,cholera,0,0,28.7,true
+2024-12-23,Adentan,malaria,33,0,28.7,true
+2024-12-23,Ashaiman,cholera,0,0,28.7,true
+2024-12-23,Ashaiman,malaria,48,0,28.7,true
+2024-12-23,Ga East,cholera,0,0,28.7,true
+2024-12-23,Ga East,malaria,44,0,28.7,true
+2024-12-23,Ga West,cholera,0,0,28.7,true
+2024-12-23,Ga West,malaria,40,0,28.7,true
+2024-12-23,Tema Metropolitan,cholera,0,0,28.7,true
+2024-12-23,Tema Metropolitan,malaria,50,0,28.7,true
+2024-12-30,Accra Metropolitan,cholera,0,3.8,28.5,true
+2024-12-30,Accra Metropolitan,malaria,106,3.8,28.5,true
+2024-12-30,Adentan,cholera,0,3.8,28.5,true
+2024-12-30,Adentan,malaria,39,3.8,28.5,true
+2024-12-30,Ashaiman,cholera,,3.8,28.5,true
+2024-12-30,Ashaiman,malaria,67,3.8,28.5,true
+2024-12-30,Ga East,cholera,0,3.8,28.5,true
+2024-12-30,Ga East,malaria,53,3.8,28.5,true
+2024-12-30,Ga West,cholera,0,3.8,28.5,true
+2024-12-30,Ga West,malaria,59,3.8,28.5,true
+2024-12-30,Tema Metropolitan,cholera,0,3.8,28.5,true
+2024-12-30,Tema Metropolitan,malaria,67,3.8,28.5,true
+2025-01-06,Accra Metropolitan,cholera,0,16.4,27.2,true
+2025-01-06,Accra Metropolitan,malaria,84,16.4,27.2,true
+2025-01-06,Adentan,cholera,0,16.4,27.2,true
+2025-01-06,Adentan,malaria,30,16.4,27.2,true
+2025-01-06,Ashaiman,cholera,0,16.4,27.2,true
+2025-01-06,Ashaiman,malaria,47,16.4,27.2,true
+2025-01-06,Ga East,cholera,0,16.4,27.2,true
+2025-01-06,Ga East,malaria,41,16.4,27.2,true
+2025-01-06,Ga West,cholera,,16.4,27.2,true
+2025-01-06,Ga West,malaria,41,16.4,27.2,true
+2025-01-06,Tema Metropolitan,cholera,0,16.4,27.2,true
+2025-01-06,Tema Metropolitan,malaria,69,16.4,27.2,true
+2025-01-13,Accra Metropolitan,cholera,0,11.5,27.8,true
+2025-01-13,Accra Metropolitan,malaria,71,11.5,27.8,true
+2025-01-13,Adentan,cholera,0,11.5,27.8,true
+2025-01-13,Adentan,malaria,27,11.5,27.8,true
+2025-01-13,Ashaiman,cholera,0,11.5,27.8,true
+2025-01-13,Ashaiman,malaria,41,11.5,27.8,true
+2025-01-13,Ga East,cholera,0,11.5,27.8,true
+2025-01-13,Ga East,malaria,37,11.5,27.8,true
+2025-01-13,Ga West,cholera,0,11.5,27.8,true
+2025-01-13,Ga West,malaria,58,11.5,27.8,true
+2025-01-13,Tema Metropolitan,cholera,0,11.5,27.8,true
+2025-01-13,Tema Metropolitan,malaria,64,11.5,27.8,true
+2025-01-20,Accra Metropolitan,cholera,0,10.5,28.3,true
+2025-01-20,Accra Metropolitan,malaria,75,10.5,28.3,true
+2025-01-20,Adentan,cholera,0,10.5,28.3,true
+2025-01-20,Adentan,malaria,25,10.5,28.3,true
+2025-01-20,Ashaiman,cholera,0,10.5,28.3,true
+2025-01-20,Ashaiman,malaria,43,10.5,28.3,true
+2025-01-20,Ga East,cholera,0,10.5,28.3,true
+2025-01-20,Ga East,malaria,35,10.5,28.3,true
+2025-01-20,Ga West,cholera,0,10.5,28.3,true
+2025-01-20,Ga West,malaria,42,10.5,28.3,true
+2025-01-20,Tema Metropolitan,cholera,0,10.5,28.3,true
+2025-01-20,Tema Metropolitan,malaria,49,10.5,28.3,true
+2025-01-27,Accra Metropolitan,cholera,0,0,28.6,true
+2025-01-27,Accra Metropolitan,malaria,81,0,28.6,true
+2025-01-27,Adentan,cholera,0,0,28.6,true
+2025-01-27,Adentan,malaria,33,0,28.6,true
+2025-01-27,Ashaiman,cholera,0,0,28.6,true
+2025-01-27,Ashaiman,malaria,60,0,28.6,true
+2025-01-27,Ga East,cholera,0,0,28.6,true
+2025-01-27,Ga East,malaria,44,0,28.6,true
+2025-01-27,Ga West,cholera,0,0,28.6,true
+2025-01-27,Ga West,malaria,42,0,28.6,true
+2025-01-27,Tema Metropolitan,cholera,0,0,28.6,true
+2025-01-27,Tema Metropolitan,malaria,64,0,28.6,true
+2025-02-03,Accra Metropolitan,cholera,0,10.7,27.7,true
+2025-02-03,Accra Metropolitan,malaria,125,10.7,27.7,true
+2025-02-03,Adentan,cholera,0,10.7,27.7,true
+2025-02-03,Adentan,malaria,38,10.7,27.7,true
+2025-02-03,Ashaiman,cholera,0,10.7,27.7,true
+2025-02-03,Ashaiman,malaria,66,10.7,27.7,true
+2025-02-03,Ga East,cholera,0,10.7,27.7,true
+2025-02-03,Ga East,malaria,47,10.7,27.7,true
+2025-02-03,Ga West,cholera,0,10.7,27.7,true
+2025-02-03,Ga West,malaria,58,10.7,27.7,true
+2025-02-03,Tema Metropolitan,cholera,0,10.7,27.7,true
+2025-02-03,Tema Metropolitan,malaria,70,10.7,27.7,true
+2025-02-10,Accra Metropolitan,cholera,0,9.4,27.3,true
+2025-02-10,Accra Metropolitan,malaria,87,9.4,27.3,true
+2025-02-10,Adentan,cholera,0,9.4,27.3,true
+2025-02-10,Adentan,malaria,40,9.4,27.3,true
+2025-02-10,Ashaiman,cholera,0,9.4,27.3,true
+2025-02-10,Ashaiman,malaria,57,9.4,27.3,true
+2025-02-10,Ga East,cholera,0,9.4,27.3,true
+2025-02-10,Ga East,malaria,47,9.4,27.3,true
+2025-02-10,Ga West,cholera,0,9.4,27.3,true
+2025-02-10,Ga West,malaria,46,9.4,27.3,true
+2025-02-10,Tema Metropolitan,cholera,0,9.4,27.3,true
+2025-02-10,Tema Metropolitan,malaria,76,9.4,27.3,true
+2025-02-17,Accra Metropolitan,cholera,0,0.6,27.5,true
+2025-02-17,Accra Metropolitan,malaria,128,0.6,27.5,true
+2025-02-17,Adentan,cholera,0,0.6,27.5,true
+2025-02-17,Adentan,malaria,28,0.6,27.5,true
+2025-02-17,Ashaiman,cholera,0,0.6,27.5,true
+2025-02-17,Ashaiman,malaria,64,0.6,27.5,true
+2025-02-17,Ga East,cholera,0,0.6,27.5,true
+2025-02-17,Ga East,malaria,,0.6,27.5,true
+2025-02-17,Ga West,cholera,0,0.6,27.5,true
+2025-02-17,Ga West,malaria,49,0.6,27.5,true
+2025-02-17,Tema Metropolitan,cholera,0,0.6,27.5,true
+2025-02-17,Tema Metropolitan,malaria,70,0.6,27.5,true
+2025-02-24,Accra Metropolitan,cholera,0,0,28.5,true
+2025-02-24,Accra Metropolitan,malaria,88,0,28.5,true
+2025-02-24,Adentan,cholera,0,0,28.5,true
+2025-02-24,Adentan,malaria,27,0,28.5,true
+2025-02-24,Ashaiman,cholera,0,0,28.5,true
+2025-02-24,Ashaiman,malaria,60,0,28.5,true
+2025-02-24,Ga East,cholera,0,0,28.5,true
+2025-02-24,Ga East,malaria,36,0,28.5,true
+2025-02-24,Ga West,cholera,0,0,28.5,true
+2025-02-24,Ga West,malaria,49,0,28.5,true
+2025-02-24,Tema Metropolitan,cholera,0,0,28.5,true
+2025-02-24,Tema Metropolitan,malaria,48,0,28.5,true
+2025-03-03,Accra Metropolitan,cholera,0,5.0,28.4,true
+2025-03-03,Accra Metropolitan,malaria,111,5.0,28.4,true
+2025-03-03,Adentan,cholera,0,5.0,28.4,true
+2025-03-03,Adentan,malaria,42,5.0,28.4,true
+2025-03-03,Ashaiman,cholera,0,5.0,28.4,true
+2025-03-03,Ashaiman,malaria,48,5.0,28.4,true
+2025-03-03,Ga East,cholera,0,5.0,28.4,true
+2025-03-03,Ga East,malaria,51,5.0,28.4,true
+2025-03-03,Ga West,cholera,0,5.0,28.4,true
+2025-03-03,Ga West,malaria,51,5.0,28.4,true
+2025-03-03,Tema Metropolitan,cholera,0,5.0,28.4,true
+2025-03-03,Tema Metropolitan,malaria,55,5.0,28.4,true
+2025-03-10,Accra Metropolitan,cholera,0,18.8,28.7,true
+2025-03-10,Accra Metropolitan,malaria,81,18.8,28.7,true
+2025-03-10,Adentan,cholera,0,18.8,28.7,true
+2025-03-10,Adentan,malaria,34,18.8,28.7,true
+2025-03-10,Ashaiman,cholera,0,18.8,28.7,true
+2025-03-10,Ashaiman,malaria,59,18.8,28.7,true
+2025-03-10,Ga East,cholera,0,18.8,28.7,true
+2025-03-10,Ga East,malaria,52,18.8,28.7,true
+2025-03-10,Ga West,cholera,0,18.8,28.7,true
+2025-03-10,Ga West,malaria,51,18.8,28.7,true
+2025-03-10,Tema Metropolitan,cholera,0,18.8,28.7,true
+2025-03-10,Tema Metropolitan,malaria,65,18.8,28.7,true
+2025-03-17,Accra Metropolitan,cholera,0,0,28.1,true
+2025-03-17,Accra Metropolitan,malaria,92,0,28.1,true
+2025-03-17,Adentan,cholera,0,0,28.1,true
+2025-03-17,Adentan,malaria,27,0,28.1,true
+2025-03-17,Ashaiman,cholera,0,0,28.1,true
+2025-03-17,Ashaiman,malaria,44,0,28.1,true
+2025-03-17,Ga East,cholera,0,0,28.1,true
+2025-03-17,Ga East,malaria,42,0,28.1,true
+2025-03-17,Ga West,cholera,0,0,28.1,true
+2025-03-17,Ga West,malaria,37,0,28.1,true
+2025-03-17,Tema Metropolitan,cholera,0,0,28.1,true
+2025-03-17,Tema Metropolitan,malaria,57,0,28.1,true
+2025-03-24,Accra Metropolitan,cholera,0,1.7,27.8,true
+2025-03-24,Accra Metropolitan,malaria,79,1.7,27.8,true
+2025-03-24,Adentan,cholera,0,1.7,27.8,true
+2025-03-24,Adentan,malaria,34,1.7,27.8,true
+2025-03-24,Ashaiman,cholera,0,1.7,27.8,true
+2025-03-24,Ashaiman,malaria,46,1.7,27.8,true
+2025-03-24,Ga East,cholera,0,1.7,27.8,true
+2025-03-24,Ga East,malaria,36,1.7,27.8,true
+2025-03-24,Ga West,cholera,0,1.7,27.8,true
+2025-03-24,Ga West,malaria,41,1.7,27.8,true
+2025-03-24,Tema Metropolitan,cholera,0,1.7,27.8,true
+2025-03-24,Tema Metropolitan,malaria,61,1.7,27.8,true
+2025-03-31,Accra Metropolitan,cholera,0,16.3,27.3,true
+2025-03-31,Accra Metropolitan,malaria,90,16.3,27.3,true
+2025-03-31,Adentan,cholera,0,16.3,27.3,true
+2025-03-31,Adentan,malaria,30,16.3,27.3,true
+2025-03-31,Ashaiman,cholera,0,16.3,27.3,true
+2025-03-31,Ashaiman,malaria,64,16.3,27.3,true
+2025-03-31,Ga East,cholera,0,16.3,27.3,true
+2025-03-31,Ga East,malaria,33,16.3,27.3,true
+2025-03-31,Ga West,cholera,0,16.3,27.3,true
+2025-03-31,Ga West,malaria,49,16.3,27.3,true
+2025-03-31,Tema Metropolitan,cholera,0,16.3,27.3,true
+2025-03-31,Tema Metropolitan,malaria,65,16.3,27.3,true
+2025-04-07,Accra Metropolitan,cholera,0,2.5,28.4,true
+2025-04-07,Accra Metropolitan,malaria,109,2.5,28.4,true
+2025-04-07,Adentan,cholera,0,2.5,28.4,true
+2025-04-07,Adentan,malaria,41,2.5,28.4,true
+2025-04-07,Ashaiman,cholera,0,2.5,28.4,true
+2025-04-07,Ashaiman,malaria,66,2.5,28.4,true
+2025-04-07,Ga East,cholera,0,2.5,28.4,true
+2025-04-07,Ga East,malaria,62,2.5,28.4,true
+2025-04-07,Ga West,cholera,0,2.5,28.4,true
+2025-04-07,Ga West,malaria,44,2.5,28.4,true
+2025-04-07,Tema Metropolitan,cholera,0,2.5,28.4,true
+2025-04-07,Tema Metropolitan,malaria,84,2.5,28.4,true
+2025-04-14,Accra Metropolitan,cholera,0,4.9,28.3,true
+2025-04-14,Accra Metropolitan,malaria,70,4.9,28.3,true
+2025-04-14,Adentan,cholera,0,4.9,28.3,true
+2025-04-14,Adentan,malaria,33,4.9,28.3,true
+2025-04-14,Ashaiman,cholera,0,4.9,28.3,true
+2025-04-14,Ashaiman,malaria,54,4.9,28.3,true
+2025-04-14,Ga East,cholera,0,4.9,28.3,true
+2025-04-14,Ga East,malaria,44,4.9,28.3,true
+2025-04-14,Ga West,cholera,0,4.9,28.3,true
+2025-04-14,Ga West,malaria,37,4.9,28.3,true
+2025-04-14,Tema Metropolitan,cholera,0,4.9,28.3,true
+2025-04-14,Tema Metropolitan,malaria,50,4.9,28.3,true
+2025-04-21,Accra Metropolitan,cholera,0,12.1,28.5,true
+2025-04-21,Accra Metropolitan,malaria,99,12.1,28.5,true
+2025-04-21,Adentan,cholera,0,12.1,28.5,true
+2025-04-21,Adentan,malaria,26,12.1,28.5,true
+2025-04-21,Ashaiman,cholera,0,12.1,28.5,true
+2025-04-21,Ashaiman,malaria,49,12.1,28.5,true
+2025-04-21,Ga East,cholera,0,12.1,28.5,true
+2025-04-21,Ga East,malaria,37,12.1,28.5,true
+2025-04-21,Ga West,cholera,0,12.1,28.5,true
+2025-04-21,Ga West,malaria,32,12.1,28.5,true
+2025-04-21,Tema Metropolitan,cholera,0,12.1,28.5,true
+2025-04-21,Tema Metropolitan,malaria,58,12.1,28.5,true
+2025-04-28,Accra Metropolitan,cholera,0,7.6,28.2,true
+2025-04-28,Accra Metropolitan,malaria,102,7.6,28.2,true
+2025-04-28,Adentan,cholera,0,7.6,28.2,true
+2025-04-28,Adentan,malaria,32,7.6,28.2,true
+2025-04-28,Ashaiman,cholera,0,7.6,28.2,true
+2025-04-28,Ashaiman,malaria,74,7.6,28.2,true
+2025-04-28,Ga East,cholera,0,7.6,28.2,true
+2025-04-28,Ga East,malaria,46,7.6,28.2,true
+2025-04-28,Ga West,cholera,0,7.6,28.2,true
+2025-04-28,Ga West,malaria,60,7.6,28.2,true
+2025-04-28,Tema Metropolitan,cholera,0,7.6,28.2,true
+2025-04-28,Tema Metropolitan,malaria,81,7.6,28.2,true
+2025-05-05,Accra Metropolitan,cholera,0,28.8,27.6,true
+2025-05-05,Accra Metropolitan,malaria,66,28.8,27.6,true
+2025-05-05,Adentan,cholera,0,28.8,27.6,true
+2025-05-05,Adentan,malaria,38,28.8,27.6,true
+2025-05-05,Ashaiman,cholera,,28.8,27.6,true
+2025-05-05,Ashaiman,malaria,37,28.8,27.6,true
+2025-05-05,Ga East,cholera,0,28.8,27.6,true
+2025-05-05,Ga East,malaria,39,28.8,27.6,true
+2025-05-05,Ga West,cholera,0,28.8,27.6,true
+2025-05-05,Ga West,malaria,37,28.8,27.6,true
+2025-05-05,Tema Metropolitan,cholera,0,28.8,27.6,true
+2025-05-05,Tema Metropolitan,malaria,69,28.8,27.6,true
+2025-05-12,Accra Metropolitan,cholera,0,29.5,28.2,true
+2025-05-12,Accra Metropolitan,malaria,90,29.5,28.2,true
+2025-05-12,Adentan,cholera,0,29.5,28.2,true
+2025-05-12,Adentan,malaria,37,29.5,28.2,true
+2025-05-12,Ashaiman,cholera,0,29.5,28.2,true
+2025-05-12,Ashaiman,malaria,55,29.5,28.2,true
+2025-05-12,Ga East,cholera,,29.5,28.2,true
+2025-05-12,Ga East,malaria,41,29.5,28.2,true
+2025-05-12,Ga West,cholera,0,29.5,28.2,true
+2025-05-12,Ga West,malaria,42,29.5,28.2,true
+2025-05-12,Tema Metropolitan,cholera,,29.5,28.2,true
+2025-05-12,Tema Metropolitan,malaria,60,29.5,28.2,true
+2025-05-19,Accra Metropolitan,cholera,0,58.8,27.3,true
+2025-05-19,Accra Metropolitan,malaria,91,58.8,27.3,true
+2025-05-19,Adentan,cholera,0,58.8,27.3,true
+2025-05-19,Adentan,malaria,30,58.8,27.3,true
+2025-05-19,Ashaiman,cholera,0,58.8,27.3,true
+2025-05-19,Ashaiman,malaria,68,58.8,27.3,true
+2025-05-19,Ga East,cholera,0,58.8,27.3,true
+2025-05-19,Ga East,malaria,42,58.8,27.3,true
+2025-05-19,Ga West,cholera,0,58.8,27.3,true
+2025-05-19,Ga West,malaria,53,58.8,27.3,true
+2025-05-19,Tema Metropolitan,cholera,0,58.8,27.3,true
+2025-05-19,Tema Metropolitan,malaria,70,58.8,27.3,true
+2025-05-26,Accra Metropolitan,cholera,0,61.4,26.9,true
+2025-05-26,Accra Metropolitan,malaria,93,61.4,26.9,true
+2025-05-26,Adentan,cholera,0,61.4,26.9,true
+2025-05-26,Adentan,malaria,35,61.4,26.9,true
+2025-05-26,Ashaiman,cholera,0,61.4,26.9,true
+2025-05-26,Ashaiman,malaria,56,61.4,26.9,true
+2025-05-26,Ga East,cholera,0,61.4,26.9,true
+2025-05-26,Ga East,malaria,44,61.4,26.9,true
+2025-05-26,Ga West,cholera,0,61.4,26.9,true
+2025-05-26,Ga West,malaria,45,61.4,26.9,true
+2025-05-26,Tema Metropolitan,cholera,0,61.4,26.9,true
+2025-05-26,Tema Metropolitan,malaria,56,61.4,26.9,true
+2025-06-02,Accra Metropolitan,cholera,0,83.3,26.7,true
+2025-06-02,Accra Metropolitan,malaria,119,83.3,26.7,true
+2025-06-02,Adentan,cholera,,83.3,26.7,true
+2025-06-02,Adentan,malaria,44,83.3,26.7,true
+2025-06-02,Ashaiman,cholera,0,83.3,26.7,true
+2025-06-02,Ashaiman,malaria,68,83.3,26.7,true
+2025-06-02,Ga East,cholera,0,83.3,26.7,true
+2025-06-02,Ga East,malaria,58,83.3,26.7,true
+2025-06-02,Ga West,cholera,0,83.3,26.7,true
+2025-06-02,Ga West,malaria,66,83.3,26.7,true
+2025-06-02,Tema Metropolitan,cholera,0,83.3,26.7,true
+2025-06-02,Tema Metropolitan,malaria,71,83.3,26.7,true
+2025-06-09,Accra Metropolitan,cholera,0,63.6,26.5,true
+2025-06-09,Accra Metropolitan,malaria,124,63.6,26.5,true
+2025-06-09,Adentan,cholera,0,63.6,26.5,true
+2025-06-09,Adentan,malaria,39,63.6,26.5,true
+2025-06-09,Ashaiman,cholera,0,63.6,26.5,true
+2025-06-09,Ashaiman,malaria,81,63.6,26.5,true
+2025-06-09,Ga East,cholera,0,63.6,26.5,true
+2025-06-09,Ga East,malaria,56,63.6,26.5,true
+2025-06-09,Ga West,cholera,0,63.6,26.5,true
+2025-06-09,Ga West,malaria,61,63.6,26.5,true
+2025-06-09,Tema Metropolitan,cholera,0,63.6,26.5,true
+2025-06-09,Tema Metropolitan,malaria,81,63.6,26.5,true
+2025-06-16,Accra Metropolitan,cholera,0,62.7,25.6,true
+2025-06-16,Accra Metropolitan,malaria,161,62.7,25.6,true
+2025-06-16,Adentan,cholera,0,62.7,25.6,true
+2025-06-16,Adentan,malaria,54,62.7,25.6,true
+2025-06-16,Ashaiman,cholera,0,62.7,25.6,true
+2025-06-16,Ashaiman,malaria,87,62.7,25.6,true
+2025-06-16,Ga East,cholera,0,62.7,25.6,true
+2025-06-16,Ga East,malaria,74,62.7,25.6,true
+2025-06-16,Ga West,cholera,0,62.7,25.6,true
+2025-06-16,Ga West,malaria,89,62.7,25.6,true
+2025-06-16,Tema Metropolitan,cholera,0,62.7,25.6,true
+2025-06-16,Tema Metropolitan,malaria,128,62.7,25.6,true
+2025-06-23,Accra Metropolitan,cholera,0,28.8,26.5,true
+2025-06-23,Accra Metropolitan,malaria,157,28.8,26.5,true
+2025-06-23,Adentan,cholera,0,28.8,26.5,true
+2025-06-23,Adentan,malaria,58,28.8,26.5,true
+2025-06-23,Ashaiman,cholera,0,28.8,26.5,true
+2025-06-23,Ashaiman,malaria,105,28.8,26.5,true
+2025-06-23,Ga East,cholera,0,28.8,26.5,true
+2025-06-23,Ga East,malaria,76,28.8,26.5,true
+2025-06-23,Ga West,cholera,0,28.8,26.5,true
+2025-06-23,Ga West,malaria,98,28.8,26.5,true
+2025-06-23,Tema Metropolitan,cholera,0,28.8,26.5,true
+2025-06-23,Tema Metropolitan,malaria,123,28.8,26.5,true
+2025-06-30,Accra Metropolitan,cholera,0,26.1,26.4,true
+2025-06-30,Accra Metropolitan,malaria,218,26.1,26.4,true
+2025-06-30,Adentan,cholera,0,26.1,26.4,true
+2025-06-30,Adentan,malaria,69,26.1,26.4,true
+2025-06-30,Ashaiman,cholera,0,26.1,26.4,true
+2025-06-30,Ashaiman,malaria,121,26.1,26.4,true
+2025-06-30,Ga East,cholera,,26.1,26.4,true
+2025-06-30,Ga East,malaria,102,26.1,26.4,true
+2025-06-30,Ga West,cholera,0,26.1,26.4,true
+2025-06-30,Ga West,malaria,,26.1,26.4,true
+2025-06-30,Tema Metropolitan,cholera,0,26.1,26.4,true
+2025-06-30,Tema Metropolitan,malaria,115,26.1,26.4,true
+2025-07-07,Accra Metropolitan,cholera,0,20.2,26.0,true
+2025-07-07,Accra Metropolitan,malaria,170,20.2,26.0,true
+2025-07-07,Adentan,cholera,0,20.2,26.0,true
+2025-07-07,Adentan,malaria,62,20.2,26.0,true
+2025-07-07,Ashaiman,cholera,0,20.2,26.0,true
+2025-07-07,Ashaiman,malaria,121,20.2,26.0,true
+2025-07-07,Ga East,cholera,0,20.2,26.0,true
+2025-07-07,Ga East,malaria,,20.2,26.0,true
+2025-07-07,Ga West,cholera,0,20.2,26.0,true
+2025-07-07,Ga West,malaria,92,20.2,26.0,true
+2025-07-07,Tema Metropolitan,cholera,0,20.2,26.0,true
+2025-07-07,Tema Metropolitan,malaria,117,20.2,26.0,true
+2025-07-14,Accra Metropolitan,cholera,0,25.3,25.6,true
+2025-07-14,Accra Metropolitan,malaria,147,25.3,25.6,true
+2025-07-14,Adentan,cholera,0,25.3,25.6,true
+2025-07-14,Adentan,malaria,63,25.3,25.6,true
+2025-07-14,Ashaiman,cholera,0,25.3,25.6,true
+2025-07-14,Ashaiman,malaria,94,25.3,25.6,true
+2025-07-14,Ga East,cholera,0,25.3,25.6,true
+2025-07-14,Ga East,malaria,73,25.3,25.6,true
+2025-07-14,Ga West,cholera,22,25.3,25.6,true
+2025-07-14,Ga West,malaria,89,25.3,25.6,true
+2025-07-14,Tema Metropolitan,cholera,0,25.3,25.6,true
+2025-07-14,Tema Metropolitan,malaria,123,25.3,25.6,true
+2025-07-21,Accra Metropolitan,cholera,0,0,26.1,true
+2025-07-21,Accra Metropolitan,malaria,133,0,26.1,true
+2025-07-21,Adentan,cholera,0,0,26.1,true
+2025-07-21,Adentan,malaria,46,0,26.1,true
+2025-07-21,Ashaiman,cholera,0,0,26.1,true
+2025-07-21,Ashaiman,malaria,74,0,26.1,true
+2025-07-21,Ga East,cholera,0,0,26.1,true
+2025-07-21,Ga East,malaria,68,0,26.1,true
+2025-07-21,Ga West,cholera,30,0,26.1,true
+2025-07-21,Ga West,malaria,56,0,26.1,true
+2025-07-21,Tema Metropolitan,cholera,0,0,26.1,true
+2025-07-21,Tema Metropolitan,malaria,79,0,26.1,true
+2025-07-28,Accra Metropolitan,cholera,0,14.0,26.6,true
+2025-07-28,Accra Metropolitan,malaria,116,14.0,26.6,true
+2025-07-28,Adentan,cholera,0,14.0,26.6,true
+2025-07-28,Adentan,malaria,37,14.0,26.6,true
+2025-07-28,Ashaiman,cholera,0,14.0,26.6,true
+2025-07-28,Ashaiman,malaria,78,14.0,26.6,true
+2025-07-28,Ga East,cholera,0,14.0,26.6,true
+2025-07-28,Ga East,malaria,57,14.0,26.6,true
+2025-07-28,Ga West,cholera,7,14.0,26.6,true
+2025-07-28,Ga West,malaria,56,14.0,26.6,true
+2025-07-28,Tema Metropolitan,cholera,0,14.0,26.6,true
+2025-07-28,Tema Metropolitan,malaria,91,14.0,26.6,true
+2025-08-04,Accra Metropolitan,cholera,0,10.1,25.7,true
+2025-08-04,Accra Metropolitan,malaria,121,10.1,25.7,true
+2025-08-04,Adentan,cholera,0,10.1,25.7,true
+2025-08-04,Adentan,malaria,38,10.1,25.7,true
+2025-08-04,Ashaiman,cholera,0,10.1,25.7,true
+2025-08-04,Ashaiman,malaria,78,10.1,25.7,true
+2025-08-04,Ga East,cholera,0,10.1,25.7,true
+2025-08-04,Ga East,malaria,56,10.1,25.7,true
+2025-08-04,Ga West,cholera,0,10.1,25.7,true
+2025-08-04,Ga West,malaria,62,10.1,25.7,true
+2025-08-04,Tema Metropolitan,cholera,0,10.1,25.7,true
+2025-08-04,Tema Metropolitan,malaria,75,10.1,25.7,true
+2025-08-11,Accra Metropolitan,cholera,0,17.4,25.3,true
+2025-08-11,Accra Metropolitan,malaria,158,17.4,25.3,true
+2025-08-11,Adentan,cholera,0,17.4,25.3,true
+2025-08-11,Adentan,malaria,42,17.4,25.3,true
+2025-08-11,Ashaiman,cholera,0,17.4,25.3,true
+2025-08-11,Ashaiman,malaria,73,17.4,25.3,true
+2025-08-11,Ga East,cholera,0,17.4,25.3,true
+2025-08-11,Ga East,malaria,60,17.4,25.3,true
+2025-08-11,Ga West,cholera,0,17.4,25.3,true
+2025-08-11,Ga West,malaria,55,17.4,25.3,true
+2025-08-11,Tema Metropolitan,cholera,0,17.4,25.3,true
+2025-08-11,Tema Metropolitan,malaria,69,17.4,25.3,true
+2025-08-18,Accra Metropolitan,cholera,0,10.9,25.2,true
+2025-08-18,Accra Metropolitan,malaria,64,10.9,25.2,true
+2025-08-18,Adentan,cholera,0,10.9,25.2,true
+2025-08-18,Adentan,malaria,33,10.9,25.2,true
+2025-08-18,Ashaiman,cholera,0,10.9,25.2,true
+2025-08-18,Ashaiman,malaria,50,10.9,25.2,true
+2025-08-18,Ga East,cholera,0,10.9,25.2,true
+2025-08-18,Ga East,malaria,40,10.9,25.2,true
+2025-08-18,Ga West,cholera,0,10.9,25.2,true
+2025-08-18,Ga West,malaria,41,10.9,25.2,true
+2025-08-18,Tema Metropolitan,cholera,0,10.9,25.2,true
+2025-08-18,Tema Metropolitan,malaria,47,10.9,25.2,true
+2025-08-25,Accra Metropolitan,cholera,0,6.0,25.5,true
+2025-08-25,Accra Metropolitan,malaria,96,6.0,25.5,true
+2025-08-25,Adentan,cholera,0,6.0,25.5,true
+2025-08-25,Adentan,malaria,36,6.0,25.5,true
+2025-08-25,Ashaiman,cholera,0,6.0,25.5,true
+2025-08-25,Ashaiman,malaria,63,6.0,25.5,true
+2025-08-25,Ga East,cholera,0,6.0,25.5,true
+2025-08-25,Ga East,malaria,47,6.0,25.5,true
+2025-08-25,Ga West,cholera,0,6.0,25.5,true
+2025-08-25,Ga West,malaria,62,6.0,25.5,true
+2025-08-25,Tema Metropolitan,cholera,0,6.0,25.5,true
+2025-08-25,Tema Metropolitan,malaria,59,6.0,25.5,true
+2025-09-01,Accra Metropolitan,cholera,0,2.7,24.9,true
+2025-09-01,Accra Metropolitan,malaria,75,2.7,24.9,true
+2025-09-01,Adentan,cholera,0,2.7,24.9,true
+2025-09-01,Adentan,malaria,27,2.7,24.9,true
+2025-09-01,Ashaiman,cholera,0,2.7,24.9,true
+2025-09-01,Ashaiman,malaria,69,2.7,24.9,true
+2025-09-01,Ga East,cholera,0,2.7,24.9,true
+2025-09-01,Ga East,malaria,48,2.7,24.9,true
+2025-09-01,Ga West,cholera,0,2.7,24.9,true
+2025-09-01,Ga West,malaria,44,2.7,24.9,true
+2025-09-01,Tema Metropolitan,cholera,0,2.7,24.9,true
+2025-09-01,Tema Metropolitan,malaria,72,2.7,24.9,true
+2025-09-08,Accra Metropolitan,cholera,0,0.1,25.4,true
+2025-09-08,Accra Metropolitan,malaria,91,0.1,25.4,true
+2025-09-08,Adentan,cholera,0,0.1,25.4,true
+2025-09-08,Adentan,malaria,35,0.1,25.4,true
+2025-09-08,Ashaiman,cholera,,0.1,25.4,true
+2025-09-08,Ashaiman,malaria,56,0.1,25.4,true
+2025-09-08,Ga East,cholera,0,0.1,25.4,true
+2025-09-08,Ga East,malaria,41,0.1,25.4,true
+2025-09-08,Ga West,cholera,0,0.1,25.4,true
+2025-09-08,Ga West,malaria,62,0.1,25.4,true
+2025-09-08,Tema Metropolitan,cholera,0,0.1,25.4,true
+2025-09-08,Tema Metropolitan,malaria,93,0.1,25.4,true
+2025-09-15,Accra Metropolitan,cholera,0,17.6,25.6,true
+2025-09-15,Accra Metropolitan,malaria,92,17.6,25.6,true
+2025-09-15,Adentan,cholera,0,17.6,25.6,true
+2025-09-15,Adentan,malaria,35,17.6,25.6,true
+2025-09-15,Ashaiman,cholera,0,17.6,25.6,true
+2025-09-15,Ashaiman,malaria,59,17.6,25.6,true
+2025-09-15,Ga East,cholera,0,17.6,25.6,true
+2025-09-15,Ga East,malaria,57,17.6,25.6,true
+2025-09-15,Ga West,cholera,0,17.6,25.6,true
+2025-09-15,Ga West,malaria,57,17.6,25.6,true
+2025-09-15,Tema Metropolitan,cholera,0,17.6,25.6,true
+2025-09-15,Tema Metropolitan,malaria,64,17.6,25.6,true
+2025-09-22,Accra Metropolitan,cholera,,22.7,26.5,true
+2025-09-22,Accra Metropolitan,malaria,101,22.7,26.5,true
+2025-09-22,Adentan,cholera,0,22.7,26.5,true
+2025-09-22,Adentan,malaria,35,22.7,26.5,true
+2025-09-22,Ashaiman,cholera,0,22.7,26.5,true
+2025-09-22,Ashaiman,malaria,67,22.7,26.5,true
+2025-09-22,Ga East,cholera,0,22.7,26.5,true
+2025-09-22,Ga East,malaria,44,22.7,26.5,true
+2025-09-22,Ga West,cholera,0,22.7,26.5,true
+2025-09-22,Ga West,malaria,49,22.7,26.5,true
+2025-09-22,Tema Metropolitan,cholera,0,22.7,26.5,true
+2025-09-22,Tema Metropolitan,malaria,69,22.7,26.5,true
+2025-09-29,Accra Metropolitan,cholera,0,48.0,26.1,true
+2025-09-29,Accra Metropolitan,malaria,98,48.0,26.1,true
+2025-09-29,Adentan,cholera,0,48.0,26.1,true
+2025-09-29,Adentan,malaria,37,48.0,26.1,true
+2025-09-29,Ashaiman,cholera,0,48.0,26.1,true
+2025-09-29,Ashaiman,malaria,53,48.0,26.1,true
+2025-09-29,Ga East,cholera,0,48.0,26.1,true
+2025-09-29,Ga East,malaria,40,48.0,26.1,true
+2025-09-29,Ga West,cholera,0,48.0,26.1,true
+2025-09-29,Ga West,malaria,45,48.0,26.1,true
+2025-09-29,Tema Metropolitan,cholera,0,48.0,26.1,true
+2025-09-29,Tema Metropolitan,malaria,67,48.0,26.1,true
+2025-10-06,Accra Metropolitan,cholera,0,30.1,26.3,true
+2025-10-06,Accra Metropolitan,malaria,91,30.1,26.3,true
+2025-10-06,Adentan,cholera,22,30.1,26.3,true
+2025-10-06,Adentan,malaria,32,30.1,26.3,true
+2025-10-06,Ashaiman,cholera,0,30.1,26.3,true
+2025-10-06,Ashaiman,malaria,52,30.1,26.3,true
+2025-10-06,Ga East,cholera,0,30.1,26.3,true
+2025-10-06,Ga East,malaria,32,30.1,26.3,true
+2025-10-06,Ga West,cholera,0,30.1,26.3,true
+2025-10-06,Ga West,malaria,,30.1,26.3,true
+2025-10-06,Tema Metropolitan,cholera,0,30.1,26.3,true
+2025-10-06,Tema Metropolitan,malaria,46,30.1,26.3,true
+2025-10-13,Accra Metropolitan,cholera,0,34.4,25.5,true
+2025-10-13,Accra Metropolitan,malaria,121,34.4,25.5,true
+2025-10-13,Adentan,cholera,29,34.4,25.5,true
+2025-10-13,Adentan,malaria,34,34.4,25.5,true
+2025-10-13,Ashaiman,cholera,0,34.4,25.5,true
+2025-10-13,Ashaiman,malaria,72,34.4,25.5,true
+2025-10-13,Ga East,cholera,0,34.4,25.5,true
+2025-10-13,Ga East,malaria,57,34.4,25.5,true
+2025-10-13,Ga West,cholera,0,34.4,25.5,true
+2025-10-13,Ga West,malaria,51,34.4,25.5,true
+2025-10-13,Tema Metropolitan,cholera,0,34.4,25.5,true
+2025-10-13,Tema Metropolitan,malaria,69,34.4,25.5,true
+2025-10-20,Accra Metropolitan,cholera,0,11.7,26.3,true
+2025-10-20,Accra Metropolitan,malaria,122,11.7,26.3,true
+2025-10-20,Adentan,cholera,27,11.7,26.3,true
+2025-10-20,Adentan,malaria,40,11.7,26.3,true
+2025-10-20,Ashaiman,cholera,0,11.7,26.3,true
+2025-10-20,Ashaiman,malaria,74,11.7,26.3,true
+2025-10-20,Ga East,cholera,0,11.7,26.3,true
+2025-10-20,Ga East,malaria,57,11.7,26.3,true
+2025-10-20,Ga West,cholera,0,11.7,26.3,true
+2025-10-20,Ga West,malaria,57,11.7,26.3,true
+2025-10-20,Tema Metropolitan,cholera,0,11.7,26.3,true
+2025-10-20,Tema Metropolitan,malaria,69,11.7,26.3,true
+2025-10-27,Accra Metropolitan,cholera,0,12.9,25.6,true
+2025-10-27,Accra Metropolitan,malaria,167,12.9,25.6,true
+2025-10-27,Adentan,cholera,27,12.9,25.6,true
+2025-10-27,Adentan,malaria,59,12.9,25.6,true
+2025-10-27,Ashaiman,cholera,0,12.9,25.6,true
+2025-10-27,Ashaiman,malaria,91,12.9,25.6,true
+2025-10-27,Ga East,cholera,0,12.9,25.6,true
+2025-10-27,Ga East,malaria,75,12.9,25.6,true
+2025-10-27,Ga West,cholera,0,12.9,25.6,true
+2025-10-27,Ga West,malaria,72,12.9,25.6,true
+2025-10-27,Tema Metropolitan,cholera,0,12.9,25.6,true
+2025-10-27,Tema Metropolitan,malaria,111,12.9,25.6,true
+2025-11-03,Accra Metropolitan,cholera,0,12.2,26.5,true
+2025-11-03,Accra Metropolitan,malaria,147,12.2,26.5,true
+2025-11-03,Adentan,cholera,6,12.2,26.5,true
+2025-11-03,Adentan,malaria,42,12.2,26.5,true
+2025-11-03,Ashaiman,cholera,0,12.2,26.5,true
+2025-11-03,Ashaiman,malaria,,12.2,26.5,true
+2025-11-03,Ga East,cholera,0,12.2,26.5,true
+2025-11-03,Ga East,malaria,59,12.2,26.5,true
+2025-11-03,Ga West,cholera,0,12.2,26.5,true
+2025-11-03,Ga West,malaria,57,12.2,26.5,true
+2025-11-03,Tema Metropolitan,cholera,0,12.2,26.5,true
+2025-11-03,Tema Metropolitan,malaria,86,12.2,26.5,true
+2025-11-10,Accra Metropolitan,cholera,0,13.5,26.7,true
+2025-11-10,Accra Metropolitan,malaria,133,13.5,26.7,true
+2025-11-10,Adentan,cholera,29,13.5,26.7,true
+2025-11-10,Adentan,malaria,43,13.5,26.7,true
+2025-11-10,Ashaiman,cholera,0,13.5,26.7,true
+2025-11-10,Ashaiman,malaria,85,13.5,26.7,true
+2025-11-10,Ga East,cholera,0,13.5,26.7,true
+2025-11-10,Ga East,malaria,55,13.5,26.7,true
+2025-11-10,Ga West,cholera,0,13.5,26.7,true
+2025-11-10,Ga West,malaria,61,13.5,26.7,true
+2025-11-10,Tema Metropolitan,cholera,0,13.5,26.7,true
+2025-11-10,Tema Metropolitan,malaria,97,13.5,26.7,true
+2025-11-17,Accra Metropolitan,cholera,0,17.1,26.3,true
+2025-11-17,Accra Metropolitan,malaria,76,17.1,26.3,true
+2025-11-17,Adentan,cholera,2,17.1,26.3,true
+2025-11-17,Adentan,malaria,31,17.1,26.3,true
+2025-11-17,Ashaiman,cholera,0,17.1,26.3,true
+2025-11-17,Ashaiman,malaria,47,17.1,26.3,true
+2025-11-17,Ga East,cholera,0,17.1,26.3,true
+2025-11-17,Ga East,malaria,50,17.1,26.3,true
+2025-11-17,Ga West,cholera,,17.1,26.3,true
+2025-11-17,Ga West,malaria,59,17.1,26.3,true
+2025-11-17,Tema Metropolitan,cholera,0,17.1,26.3,true
+2025-11-17,Tema Metropolitan,malaria,73,17.1,26.3,true
+2025-11-24,Accra Metropolitan,cholera,0,4.8,27.8,true
+2025-11-24,Accra Metropolitan,malaria,104,4.8,27.8,true
+2025-11-24,Adentan,cholera,20,4.8,27.8,true
+2025-11-24,Adentan,malaria,34,4.8,27.8,true
+2025-11-24,Ashaiman,cholera,0,4.8,27.8,true
+2025-11-24,Ashaiman,malaria,55,4.8,27.8,true
+2025-11-24,Ga East,cholera,0,4.8,27.8,true
+2025-11-24,Ga East,malaria,51,4.8,27.8,true
+2025-11-24,Ga West,cholera,0,4.8,27.8,true
+2025-11-24,Ga West,malaria,47,4.8,27.8,true
+2025-11-24,Tema Metropolitan,cholera,0,4.8,27.8,true
+2025-11-24,Tema Metropolitan,malaria,62,4.8,27.8,true
+2025-12-01,Accra Metropolitan,cholera,0,0,27.3,true
+2025-12-01,Accra Metropolitan,malaria,94,0,27.3,true
+2025-12-01,Adentan,cholera,0,0,27.3,true
+2025-12-01,Adentan,malaria,32,0,27.3,true
+2025-12-01,Ashaiman,cholera,0,0,27.3,true
+2025-12-01,Ashaiman,malaria,58,0,27.3,true
+2025-12-01,Ga East,cholera,0,0,27.3,true
+2025-12-01,Ga East,malaria,48,0,27.3,true
+2025-12-01,Ga West,cholera,0,0,27.3,true
+2025-12-01,Ga West,malaria,37,0,27.3,true
+2025-12-01,Tema Metropolitan,cholera,0,0,27.3,true
+2025-12-01,Tema Metropolitan,malaria,67,0,27.3,true
+2025-12-08,Accra Metropolitan,cholera,0,8.7,26.2,true
+2025-12-08,Accra Metropolitan,malaria,87,8.7,26.2,true
+2025-12-08,Adentan,cholera,0,8.7,26.2,true
+2025-12-08,Adentan,malaria,37,8.7,26.2,true
+2025-12-08,Ashaiman,cholera,0,8.7,26.2,true
+2025-12-08,Ashaiman,malaria,61,8.7,26.2,true
+2025-12-08,Ga East,cholera,0,8.7,26.2,true
+2025-12-08,Ga East,malaria,61,8.7,26.2,true
+2025-12-08,Ga West,cholera,0,8.7,26.2,true
+2025-12-08,Ga West,malaria,53,8.7,26.2,true
+2025-12-08,Tema Metropolitan,cholera,0,8.7,26.2,true
+2025-12-08,Tema Metropolitan,malaria,72,8.7,26.2,true
+2025-12-15,Accra Metropolitan,cholera,0,9.1,27.6,true
+2025-12-15,Accra Metropolitan,malaria,95,9.1,27.6,true
+2025-12-15,Adentan,cholera,0,9.1,27.6,true
+2025-12-15,Adentan,malaria,32,9.1,27.6,true
+2025-12-15,Ashaiman,cholera,0,9.1,27.6,true
+2025-12-15,Ashaiman,malaria,57,9.1,27.6,true
+2025-12-15,Ga East,cholera,0,9.1,27.6,true
+2025-12-15,Ga East,malaria,54,9.1,27.6,true
+2025-12-15,Ga West,cholera,0,9.1,27.6,true
+2025-12-15,Ga West,malaria,59,9.1,27.6,true
+2025-12-15,Tema Metropolitan,cholera,0,9.1,27.6,true
+2025-12-15,Tema Metropolitan,malaria,76,9.1,27.6,true
+2025-12-22,Accra Metropolitan,cholera,0,8.9,27.3,true
+2025-12-22,Accra Metropolitan,malaria,97,8.9,27.3,true
+2025-12-22,Adentan,cholera,0,8.9,27.3,true
+2025-12-22,Adentan,malaria,29,8.9,27.3,true
+2025-12-22,Ashaiman,cholera,0,8.9,27.3,true
+2025-12-22,Ashaiman,malaria,70,8.9,27.3,true
+2025-12-22,Ga East,cholera,0,8.9,27.3,true
+2025-12-22,Ga East,malaria,45,8.9,27.3,true
+2025-12-22,Ga West,cholera,0,8.9,27.3,true
+2025-12-22,Ga West,malaria,45,8.9,27.3,true
+2025-12-22,Tema Metropolitan,cholera,0,8.9,27.3,true
+2025-12-22,Tema Metropolitan,malaria,52,8.9,27.3,true
